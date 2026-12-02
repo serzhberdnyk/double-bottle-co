@@ -1,0 +1,3699 @@
+{
+  "capturedAt": "2026-12-02",
+  "source": "https://doublebottle.co",
+  "exportKind": "public-read-only-migration-snapshot",
+  "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+  "generation": 138,
+  "itemCount": 12,
+  "catalogue": {
+    "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+    "generation": 138,
+    "items": [
+      {
+        "id": "p_1cdc3b7fc1625ada979ad010",
+        "slug": "andaman-pearls-two-days",
+        "title": "Четыре жемчужины Андамана | Пхи-Пхи: Майа бэй, Острова Д. Бонда, остров цыган",
+        "description": "Откройте четыре жемчужины Андаманского моря! Райские острова, бирюзовая вода, белоснежные пляжи и яркие впечатления в одном незабываемом путешествии!",
+        "descriptionEdited": true,
+        "category": "sea",
+        "image": "/api/catalog-media/76605d971fdc9498e8b9913e78643769947ac0f9889368b2a335e510f90d5646",
+        "imageAlt": "",
+        "status": "on_request",
+        "featuredRank": 100,
+        "variants": [
+          {
+            "id": "v_2e6aed6250e85a4f9ec6d3c6",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_801b6f02629e0c7be2e0f49d6bad",
+            "name": "4 жемчужины Андамана",
+            "description": "4 жемчужины Андамана Deluxe | 2 дня 1 ночь",
+            "duration": "2 дня /1ночь",
+            "days": 2,
+            "transport": "Скоростная лодка",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "phang-nga-bay",
+                "sequence": 1,
+                "visitType": "passage",
+                "required": true,
+                "note": "Залив Пханг Нга и остров Джеймса Бонда",
+                "name": "Залив Пханг Нга",
+                "lat": 8.283333,
+                "lng": 98.6
+              },
+              {
+                "destinationId": "james-bond",
+                "sequence": 2,
+                "visitType": "landing",
+                "required": true,
+                "note": "Залив Пханг Нга и остров Джеймса Бонда",
+                "name": "Джеймс Бонд",
+                "lat": 8.274476,
+                "lng": 98.50109
+              }
+            ],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_2e6aed6250e85a4f9ec6d3c6_0",
+                "amountMinor": 560000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_2e6aed6250e85a4f9ec6d3c6_1",
+                "amountMinor": 470000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_at_ks_1d",
+        "slug": "a-time-khao-sok-cheow-lan-day",
+        "title": "Као Сок + Чео Лан  | Удивительная Пханг-Нга",
+        "description": "Откройте магию Каосока и озера Чеолан! Изумрудная вода, величественные скалы, древние джунгли и захватывающие пейзажи — незабываемое путешествие в сердце дикой природы Таиланда!",
+        "descriptionEdited": true,
+        "category": "nature",
+        "image": "/api/catalog-media/07d5a438c77540a6c24f72accd727de064ef86a6c9b983e69e32ef3b6b82a58b",
+        "imageAlt": "Буклет A-Time: Као Сок + Чео Лан — 1 день",
+        "status": "on_request",
+        "featuredRank": 20,
+        "variants": [
+          {
+            "id": "v_at_ks_1d_main",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_341cf5e9fca1330ba52cbe98cfd6",
+            "name": "Као Сок и Чео Лан 1 день",
+            "description": "Као Сок + Чео Лан  1 день",
+            "duration": "1 день; 06:30–17:30",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_ks_1d_main_0",
+                "amountMinor": 240000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_ks_1d_main_1",
+                "amountMinor": 200000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–10 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_editor_90bbdefc-b70f-4b62-a6b5-2041c870e430",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/aedf9a1fed9c05695d739d1bb88d905a7acc73af5c009f9f8e7f1ebcfb51c11d",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_c98d4a99760145153d7b9a74f2a5",
+            "name": "Као Сок и озеро Чео Лан | 2 дня 1 ночь",
+            "description": "размещение в Saichol raft house | standard",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_d2463e9b95b149449a1cffdf",
+                "amountMinor": 500000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_97cf192f3b41aa434e39d010",
+                "amountMinor": 460000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "от 3 до 9 лет",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_editor_bd684e74-d263-4189-ae40-0a26f4f60b18",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/9ffbfdf0a42dd39ef34c1990d1f8636f33156ea19abb20a52fa86fdd8b7aec7e",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_2f14ef94b35712f23141982024a7",
+            "name": "Као Сок, Чео Лан и Самет Нангше | 2 дня 1 ночь",
+            "description": "Озеро Чео Лан, ночь в плавучих бунгало и смотровая Самет Нангше. Размещение с вентилятором или кондиционером.",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_395623d0d232821b67a84914",
+                "amountMinor": 650000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_676c1e5220a239425a2e174a",
+                "amountMinor": 590000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "от 3 до 9 лет",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_seastar_surin_daytrip",
+        "slug": "seastar-surin-daytrip",
+        "title": "Суринские острова | деревня Мокенов",
+        "description": "Суринские острова — рай с белоснежными пляжами, бирюзовым морем и ярким подводным миром. Снорклинг, коралловые рифы и нетронутая природа Таиланда!",
+        "descriptionEdited": true,
+        "category": "islands",
+        "image": "/api/catalog-media/48687c1836fe7889ab51e8b6c55e2516bc5b00a363c713ccba3549cc29ede9c2",
+        "imageAlt": "",
+        "status": "on_request",
+        "featuredRank": 999,
+        "variants": [
+          {
+            "id": "v_editor_648cbff0-2ec4-4de7-8ed8-5269a35d723c",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/a025688be3f659eab2a4f2b99fb1796c6baf04e79db939068f558e8ec0d1f25f",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_ab46b9d9e10ede0adfb728c3ffcc",
+            "name": "Surin Islands 2 days 1 day",
+            "description": "Суринские острова — рай с белоснежными пляжами, бирюзовым морем и ярким подводным миром. Снорклинг, коралловые рифы и нетронутая природа Таиланда! ",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_45988cdd413e43f3dcd51342",
+                "amountMinor": 650000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_fab1ee9c472273877f3c1961",
+                "amountMinor": 490000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "от 3х до 9ти лет",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_editor_b13faf32-b253-4338-825b-e98c1058cdf0",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/74c1becf88377ef1c7f940293542644a8397ff1530db56e0ac9d8cb599ef6006",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_ad010ad2ee628698336a9ea2b50f",
+            "name": "Суринские острова 3 дня 2 ночи",
+            "description": "Суринские острова — рай с белоснежными пляжами, бирюзовым морем и ярким подводным миром. Снорклинг, коралловые рифы и нетронутая природа Таиланда!",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_195f5dbc7b503ba3adbcf410",
+                "amountMinor": 800000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_d60d93d4c0381051ae5152df",
+                "amountMinor": 600000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "от 3 до 9 лет",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_seastar_surin_daytrip_catamaran_2_storeys",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_04590b559cec7d35597babfdcbda",
+            "name": "Surin islands Speedboat 1 day tour",
+            "description": "Суринские острова — рай с белоснежными пляжами, бирюзовым морем и ярким подводным миром. Снорклинг, коралловые рифы и нетронутая природа Таиланда!",
+            "duration": "daytrip",
+            "days": 1,
+            "transport": "Speed catamaran 2 storeys",
+            "format": "join tour",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "surin",
+                "sequence": 1,
+                "visitType": "conditional",
+                "required": false,
+                "note": "Сурин — направление программы. Подробный маршрут не указан в договоре.",
+                "name": "Острова Сурин",
+                "lat": 9.417,
+                "lng": 97.867
+              }
+            ],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_surin_d0bab08dd02741b8c41c7d5b_v_seastar_surin_daytrip_catamaran_2_storeys_adult",
+                "amountMinor": 300000,
+                "currency": "THB",
+                "unit": "person",
+                "audience": "adult",
+                "validFrom": "2026-10-15",
+                "validUntil": "2027-05-15",
+                "conditions": "Цена за человека за программу.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_surin_d0bab08dd02741b8c41c7d5b_v_seastar_surin_daytrip_catamaran_2_storeys_child",
+                "amountMinor": 230000,
+                "currency": "THB",
+                "unit": "person",
+                "audience": "child",
+                "validFrom": "2026-10-15",
+                "validUntil": "2027-05-15",
+                "conditions": "Детский тариф: 4–11 лет. Цена за человека за программу.",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_seastar_surin_daytrip_speedboat",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/7d92eb9197b730f4c6e82587d33e298aa4ea114e57bec1c9b63a17ca95aba8dc",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_bd4087d1b8c075b17a5204445904",
+            "name": "Surin Islands Catamaran 1 day tour",
+            "description": "Суринские острова — рай с белоснежными пляжами, бирюзовым морем и ярким подводным миром. Снорклинг, коралловые рифы и нетронутая природа Таиланда!",
+            "duration": "daytrip",
+            "days": 1,
+            "transport": "Speed boat",
+            "format": "join tour",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "surin",
+                "sequence": 1,
+                "visitType": "conditional",
+                "required": false,
+                "note": "Сурин — направление программы. Подробный маршрут не указан в договоре.",
+                "name": "Острова Сурин",
+                "lat": 9.417,
+                "lng": 97.867
+              }
+            ],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_surin_d0bab08dd02741b8c41c7d5b_v_seastar_surin_daytrip_speedboat_adult",
+                "amountMinor": 330000,
+                "currency": "THB",
+                "unit": "person",
+                "audience": "adult",
+                "validFrom": "2026-10-15",
+                "validUntil": "2027-05-15",
+                "conditions": "Цена за человека за программу.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_surin_d0bab08dd02741b8c41c7d5b_v_seastar_surin_daytrip_speedboat_child",
+                "amountMinor": 260000,
+                "currency": "THB",
+                "unit": "person",
+                "audience": "child",
+                "validFrom": "2026-10-15",
+                "validUntil": "2027-05-15",
+                "conditions": "Детский тариф: 4–11 лет. Цена за человека за программу.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_da928396eab85462af9e1007",
+        "slug": "racha-coral",
+        "title": "Рача и Корал | 1 или 2 дня",
+        "description": "Пляжный день на двух островах с обедом и снорклингом.",
+        "category": "sea",
+        "image": "/api/catalog-media/1df674961f0e09ba793eb678a05bce48edc195bd72f521d9b884d6d8f17aaef5",
+        "imageAlt": "Бухта острова Рача Яй",
+        "status": "on_request",
+        "featuredRank": 3,
+        "variants": [
+          {
+            "id": "v_315b332999b050329c7d848a",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_a5ccffc6fbd6de5e380af50ea979",
+            "name": "Рача и Корал | один день",
+            "description": "Пляжный день на двух островах с обедом и снорклингом.\n",
+            "duration": "1 день",
+            "days": 1,
+            "transport": "Скоростная лодка",
+            "format": "По запросу",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "racha-yai",
+                "sequence": 1,
+                "visitType": "landing",
+                "required": true,
+                "note": "Рача: пляж и снорклинг",
+                "name": "Рача Яй",
+                "lat": 7.600329,
+                "lng": 98.365615
+              },
+              {
+                "destinationId": "coral",
+                "sequence": 2,
+                "visitType": "landing",
+                "required": true,
+                "note": "Корал: отдых на пляже",
+                "name": "Корал",
+                "lat": 7.74348,
+                "lng": 98.37244
+              }
+            ],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_3abcdaeef3b2a891",
+                "label": "Рача + Корал · 1 день",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": []
+              }
+            ],
+            "rates": []
+          },
+          {
+            "id": "v_editor_725b2204-9b11-46ca-aa47-dd52a91e04a1",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/b89e7383ab1e9707f04d6b0d2adb0bc8e52d445dc936bbd902d09ca810c702f0",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_e8225af17589789eb42f4d10957a",
+            "name": "Рача и Корал | 2 дня 1 ночь (бунгало с кондиционером)",
+            "description": "ночь в отеле Bungalow Raya Resort (бунгало с кондиционером)",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_ff877ab4c9e0a7d128727ff4",
+                "amountMinor": 370000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_d2781e6ab0322134aed87869",
+                "amountMinor": 340000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_editor_97af48c7-addb-47df-88ce-7fe7f2d853ef",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/f95ca1e58ee0ac1aba59a24eaabdc4eaf24701be69157169af7d106362f7bdbd",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_8bc0d487c5dc3b33c70bd8fcf4e6",
+            "name": "Рача и Корал | 2 дня 1 ночь (бунгало с кондиционером) + Дайвинг",
+            "description": "Включает полноценный дайвинг у острова Рача в программу",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_561f9acad68a26a541595a0e",
+                "amountMinor": 470000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_editor_afc11133-7a5f-4b10-a71d-ad948273b76a",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/85e718ebb3d788a73b227119b0f2d5b15dad017dbd9d0b81feba50d90668366c",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_7c33d7e7aca41814400a021441ab",
+            "name": "Рача и Корал | 2 дня 1 ночь (бунгало с вентилятором)",
+            "description": "ночь в отеле Bungalow Raya Resort (бунгало с вентилятором)",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_b2c49a8303d5b92cb8bb5e77",
+                "amountMinor": 270000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_4ef261e904195082b510b422",
+                "amountMinor": 240000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "от 3 до 9 лет",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_7cbe8b01189d5eaca6d50242",
+        "slug": "phi-phi-paradise",
+        "title": "Пхи-Пхи | на катамаране",
+        "description": "Майя Бэй, лагуна Пиле и Бамбу на двухпалубном катамаране",
+        "descriptionEdited": true,
+        "category": "sea",
+        "image": "/api/catalog-media/151f6324fed171017eae3205e252af4dd99147e5cbd8459a8ed3e75ccd665c47",
+        "imageAlt": "Майя Бэй, Пхи-Пхи",
+        "status": "on_request",
+        "featuredRank": 1,
+        "variants": [
+          {
+            "id": "v_38a70ad445c25c58b0496033",
+            "runningDays": [
+              1,
+              3,
+              5
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_77461c16ccedee8be1ef05d9ef8a",
+            "name": "Пхи-Пхи на катамаране с ранним выездом",
+            "description": "Майя Бэй, лагуна Пиле, Пхи-Пхи Дон и Бамбу",
+            "duration": "1 день",
+            "days": 1,
+            "transport": "Катамаран",
+            "format": "По запросу",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "phi-phi-leh",
+                "sequence": 1,
+                "visitType": "conditional",
+                "required": false,
+                "note": "Вариант включает отдельные точки острова. Смотрите программу: высадка, купание и осмотр различаются.",
+                "name": "Пхи-Пхи Ле",
+                "lat": 7.683056,
+                "lng": 98.766111
+              },
+              {
+                "destinationId": "phi-phi-don",
+                "sequence": 2,
+                "visitType": "landing",
+                "required": true,
+                "note": "Пхи-Пхи Дон: обед и свободное время",
+                "name": "Пхи-Пхи Дон",
+                "lat": 7.74433,
+                "lng": 98.78112
+              }
+            ],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_2bf23ab96d94e692",
+                "label": "Катамаран · 1 день",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_38a70ad445c25c58b0496033_0",
+                "optionKey": "opt_2bf23ab96d94e692",
+                "amountMinor": 290000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_38a70ad445c25c58b0496033_1",
+                "optionKey": "opt_2bf23ab96d94e692",
+                "amountMinor": 210000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Возрастные условия детского тарифа подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_94abb867f3935f649b93980e",
+        "slug": "james-bond-catamaran",
+        "title": "Джеймс Бонд | на катамаране",
+        "description": "Залив Пханг Нга, острова Naka Yai и Rang Yai.",
+        "category": "sea",
+        "image": "/api/catalog-media/74daa63f31b38f5bfe4668abab4f9f1b1891eb79ee644a24928ac030894979ad",
+        "imageAlt": "Известняковые скалы залива Пханг Нга",
+        "status": "on_request",
+        "featuredRank": 2,
+        "variants": [
+          {
+            "id": "v_5b98f40eaa4e55718f927d3d",
+            "runningDays": [
+              1,
+              3,
+              5
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_a63e2c7f01c23040d26d5ca91f3c",
+            "name": "Катамаран · залив Пханг Нга",
+            "description": "Только по Средам",
+            "duration": "1 день",
+            "days": 1,
+            "transport": "Катамаран",
+            "format": "По запросу",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "phang-nga-bay",
+                "sequence": 1,
+                "visitType": "passage",
+                "required": true,
+                "note": "Залив Пханг Нга и остров Джеймса Бонда",
+                "name": "Залив Пханг Нга",
+                "lat": 8.283333,
+                "lng": 98.6
+              },
+              {
+                "destinationId": "james-bond",
+                "sequence": 2,
+                "visitType": "landing",
+                "required": true,
+                "note": "Залив Пханг Нга и остров Джеймса Бонда",
+                "name": "Джеймс Бонд",
+                "lat": 8.274476,
+                "lng": 98.50109
+              }
+            ],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_772978c5c2dc3b3b",
+                "label": "Катамаран · 1 день",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_5b98f40eaa4e55718f927d3d_0",
+                "optionKey": "opt_772978c5c2dc3b3b",
+                "amountMinor": 270000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_5b98f40eaa4e55718f927d3d_1",
+                "optionKey": "opt_772978c5c2dc3b3b",
+                "amountMinor": 210000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Возрастные условия детского тарифа подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_at_kl_safari_1d",
+        "slug": "a-time-khao-lak-safari",
+        "title": "Каолак Сафари - 1 day standard",
+        "description": "Каолак Сафари — полный день",
+        "descriptionEdited": true,
+        "category": "nature",
+        "image": "/api/catalog-media/62f71629a2452f8fd32fb2414c42e4c08c695d065e8fa403c5df11c2a5ac33a0",
+        "imageAlt": "Буклет A-Time: Каолак Сафари — полный день",
+        "status": "on_request",
+        "featuredRank": 20,
+        "variants": [
+          {
+            "id": "v_at_kl_safari_1d_main",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_85d8b1bd2fd5bcbaa71df7a6b9a5",
+            "name": "Каолак Сафари - 1 день",
+            "description": "Каолак Сафари — полный день",
+            "duration": "1 день;07:00–16:00",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_kl_safari_1d_main_0",
+                "amountMinor": 160000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_kl_safari_1d_main_1",
+                "amountMinor": 130000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_at_city_ab",
+        "slug": "a-time-phuket-city",
+        "title": "Обзорная экскурсия по Пхукету — City Tour A / B",
+        "description": "Обзорная экскурсия по Пхукету — City Tour A / B",
+        "descriptionEdited": true,
+        "category": "culture",
+        "image": "/api/catalog-media/5de877385e21625325bda8e7acdb76bb535e6376359a290caab35497c8723208",
+        "imageAlt": "Буклет A-Time: Обзорная экскурсия по Пхукету — City Tour A / B",
+        "status": "on_request",
+        "featuredRank": 20,
+        "variants": [
+          {
+            "id": "v_at_city_ab_a",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_23433e219b357d0e125e9c9bf41e",
+            "name": "Half Day / no shopping",
+            "description": "Обзорная экскурсия по Пхукету — City Tour A / B",
+            "duration": "6 часов",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_city_ab_a_0",
+                "amountMinor": 100000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_city_ab_a_1",
+                "amountMinor": 70000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_at_city_ab_b",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_9a866a64a8beb9559090a192c581",
+            "name": "Sunday only + local market",
+            "description": "Обзорная экскурсия по Пхукету — City Tour A / B",
+            "duration": "8 часов",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_city_ab_b_0",
+                "amountMinor": 100000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_city_ab_b_1",
+                "amountMinor": 70000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_at_ttoa_1d",
+        "slug": "a-time-treasures-andaman",
+        "title": "Сокровища Андамана — 1 день",
+        "description": "Сокровища Андамана — 1 день",
+        "descriptionEdited": true,
+        "category": "sea",
+        "image": "/api/catalog-media/ab3e6e4b2ba1b4a025880fa0d4bb28937a54c57f19514af13f277e97cf2f3e4c",
+        "imageAlt": "Буклет A-Time: Сокровища Андамана — 1 день",
+        "status": "on_request",
+        "featuredRank": 20,
+        "variants": [
+          {
+            "id": "v_at_ttoa_1d_main",
+            "runningDays": [
+              1,
+              5
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_8ea42a00445a9c59b041d3f9859a",
+            "name": "Сокровища Андамана — 1 день",
+            "description": "Сокровища Андамана — 1 день",
+            "duration": "1день/speedboat;05:00–18:30+трансфер",
+            "days": 1,
+            "transport": "Скоростная лодка",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_ttoa_1d_main_0",
+                "amountMinor": 410000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_ttoa_1d_main_1",
+                "amountMinor": 360000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_e385a3cd21ba55fa86507676",
+        "slug": "krabi-catamaran",
+        "title": "Краби | на катамаране",
+        "description": "Остров Лао Ладинг и лагуна и пляжи,смотровая площадка острова Хонг. Смотровая острова Нок.",
+        "descriptionEdited": true,
+        "category": "sea",
+        "image": "/api/catalog-media/ec82e1a4f0ae3246b1645fedc226f426f7a4471c3482884133e7a724d4185d2d",
+        "imageAlt": "",
+        "status": "on_request",
+        "featuredRank": 100,
+        "variants": [
+          {
+            "id": "v_396ca1df82695dcbb96d8e40",
+            "runningDays": [
+              2,
+              4,
+              6
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_a18954fb3f0217af01393899d2ab",
+            "name": "Краби PRO | на катамаране",
+            "description": "Живописные острова. Небольшие уютные пляжи окруженные отвесными скалами покрытыми тропической зеленью.",
+            "duration": "1 день",
+            "days": 1,
+            "transport": "Катамаран",
+            "format": "По запросу",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_485a1d335c3c91e2",
+                "label": "Катамаран · 1 день",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_396ca1df82695dcbb96d8e40_0",
+                "optionKey": "opt_485a1d335c3c91e2",
+                "amountMinor": 290000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_396ca1df82695dcbb96d8e40_1",
+                "optionKey": "opt_485a1d335c3c91e2",
+                "amountMinor": 210000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Возрастные условия детского тарифа подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_e340acb314a559f4b49a6e22",
+        "slug": "phang-nga-skywalk",
+        "title": "ОГО! Удивительная Пханг-Нга",
+        "description": "Самет Нангше, мангры и Май Кхао. Выбирайте обычную смотровую или Skywalk.",
+        "category": "nature",
+        "image": "/api/catalog-media/4604c130af1385811243c3e1ca2c61ff42bc3dd105d8a9455f5a1a6c48542a63",
+        "imageAlt": "Известняковые скалы залива Пханг Нга",
+        "status": "on_request",
+        "featuredRank": 100,
+        "variants": [
+          {
+            "id": "v_00d8c531ec5b54d09dcbad0e",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_936f98c0eff5ead8063970c3ff8b",
+            "name": "Со смотровой Самет Нангше",
+            "description": "Ого! Панг-Нга VIP + пляж с самолётами",
+            "duration": "1день;06:30–17:00",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "samet-nangshe",
+                "sequence": 1,
+                "visitType": "landing",
+                "required": true,
+                "note": "Самет Нангше: смотровая площадка",
+                "name": "Самет Нангше",
+                "lat": 8.23861,
+                "lng": 98.44527
+              }
+            ],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_b25df045eef7e397",
+                "label": "Со смотровой Самет Нангше",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": []
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_00d8c531ec5b54d09dcbad0e_0",
+                "optionKey": "opt_b25df045eef7e397",
+                "amountMinor": 350000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_00d8c531ec5b54d09dcbad0e_1",
+                "optionKey": "opt_b25df045eef7e397",
+                "amountMinor": 250000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_71922332029552a0bbe613cf",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_45021bd42dd9a66c4d91f255df42",
+            "name": "Со стеклянным Skywalk",
+            "description": "Ого! Панг-Нга + пляж с самолётами + Skywalk",
+            "duration": "1день;06:30–17:00",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_f86a921701bbbe47",
+                "label": "Со стеклянным Skywalk",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": []
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_71922332029552a0bbe613cf_0",
+                "optionKey": "opt_f86a921701bbbe47",
+                "amountMinor": 250000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_71922332029552a0bbe613cf_1",
+                "optionKey": "opt_f86a921701bbbe47",
+                "amountMinor": 210000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "p_dd70e1051d36596481a18438",
+        "slug": "similan-early",
+        "title": "Симиланы: Стандарт и EARLY BIRD (ранний выезд)",
+        "description": "Пляжи и снорклинг на Симиланах. Ранний и стандартный варианты выезда.",
+        "category": "sea",
+        "image": "/api/catalog-media/1fd8111da97f9d3806ce44801076fa89c7feeb003e9c2d4bfcaa8c262f478ece",
+        "imageAlt": "обложка Симиланы",
+        "status": "on_request",
+        "featuredRank": 100,
+        "variants": [
+          {
+            "id": "v_8b58f2a25672504db4722f01",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_3d88846b44b9adbe94a6314f1516",
+            "name": "Стандартный выезд",
+            "description": "Симиланские острова — Standard 1 день",
+            "duration": "1день/speedboat",
+            "days": 1,
+            "transport": "Скоростная лодка",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": "2026-10-19",
+            "priceOptions": [
+              {
+                "key": "opt_f5e31bee5e0e7e5a",
+                "label": "Стандартный выезд",
+                "serviceDateFrom": "2026-10-19",
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования.",
+                  "Цена для выездов с 19.10.2026; не действует на более ранние поездки.",
+                  "Стандартный выезд: ежедневно. Минимум 25 пассажиров, иначе перенос."
+                ],
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_8b58f2a25672504db4722f01_0",
+                "optionKey": "opt_f5e31bee5e0e7e5a",
+                "amountMinor": 260000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-19",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Цена для выездов с 19.10.2026; не действует на более ранние поездки. Стандартный выезд: ежедневно. Минимум 25 пассажиров, иначе перенос.",
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_8b58f2a25672504db4722f01_1",
+                "optionKey": "opt_f5e31bee5e0e7e5a",
+                "amountMinor": 220000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-19",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Цена для выездов с 19.10.2026; не действует на более ранние поездки. Стандартный выезд: ежедневно. Минимум 25 пассажиров, иначе перенос. Возрастные условия детского тарифа подтверждаются до бронирования.",
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "v_8fb9e17ef62d5ce3b8afa9a6",
+            "runningDays": [
+              1,
+              3,
+              5
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_5ed0f0a36c703629e5f960c423f4",
+            "name": "Ранний выезд",
+            "description": "",
+            "duration": "1 день",
+            "days": 1,
+            "transport": "Скоростная лодка",
+            "format": "По запросу",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": "2026-10-19",
+            "priceOptions": [
+              {
+                "key": "opt_ea770da5f538ef63",
+                "label": "Ранний выезд",
+                "serviceDateFrom": "2026-10-19",
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования.",
+                  "Цена для выездов с 19.10.2026; не действует на более ранние поездки.",
+                  "Ранний выезд: пн/ср/пт. Минимум 25 пассажиров, иначе перенос."
+                ],
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_8fb9e17ef62d5ce3b8afa9a6_0",
+                "optionKey": "opt_ea770da5f538ef63",
+                "amountMinor": 270000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-19",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Цена для выездов с 19.10.2026; не действует на более ранние поездки. Ранний выезд: пн/ср/пт. Минимум 25 пассажиров, иначе перенос.",
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_8fb9e17ef62d5ce3b8afa9a6_1",
+                "optionKey": "opt_ea770da5f538ef63",
+                "amountMinor": 230000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-19",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Цена для выездов с 19.10.2026; не действует на более ранние поездки. Ранний выезд: пн/ср/пт. Минимум 25 пассажиров, иначе перенос. Возрастные условия детского тарифа подтверждаются до бронирования.",
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "total": 12,
+    "page": 1,
+    "pages": 1,
+    "count": 12,
+    "destinations": [
+      {
+        "id": "coral",
+        "slug": "coral",
+        "name": "Корал",
+        "lat": 7.74348,
+        "lng": 98.37244,
+        "region": "andaman",
+        "description": "Небольшой остров к югу от Пхукета. Пляжи и отдых у моря.",
+        "image": null,
+        "count": 1
+      },
+      {
+        "id": "james-bond",
+        "slug": "james-bond",
+        "name": "Джеймс Бонд",
+        "lat": 8.274476,
+        "lng": 98.50109,
+        "region": "andaman",
+        "description": "Кхао Пхинг Кан и соседняя скала Ко Тапу в заливе Пханг Нга.",
+        "image": null,
+        "count": 2
+      },
+      {
+        "id": "phang-nga-bay",
+        "slug": "phang-nga-bay",
+        "name": "Залив Пханг Нга",
+        "lat": 8.283333,
+        "lng": 98.6,
+        "region": "andaman",
+        "description": "Мангры и известняковые острова. Маркер обозначает залив, не место высадки.",
+        "image": "/media/phang-nga.webp",
+        "count": 2
+      },
+      {
+        "id": "phi-phi-don",
+        "slug": "phi-phi-don",
+        "name": "Пхи-Пхи Дон",
+        "lat": 7.74433,
+        "lng": 98.78112,
+        "region": "andaman",
+        "description": "Обитаемый остров архипелага. В программах есть обед, прогулки или ночёвка.",
+        "image": "/media/phi-phi.webp",
+        "count": 1
+      },
+      {
+        "id": "phi-phi-leh",
+        "slug": "phi-phi-leh",
+        "name": "Пхи-Пхи Ле",
+        "lat": 7.683056,
+        "lng": 98.766111,
+        "region": "andaman",
+        "description": "Майя Бэй, лагуна Пиле и известняковые скалы. Характер посещения зависит от программы.",
+        "image": "/media/phi-phi.webp",
+        "count": 1
+      },
+      {
+        "id": "racha-yai",
+        "slug": "racha-yai",
+        "name": "Рача Яй",
+        "lat": 7.600329,
+        "lng": 98.365615,
+        "region": "andaman",
+        "description": "Остров с песчаными бухтами к югу от Пхукета.",
+        "image": "/media/racha.webp",
+        "count": 1
+      },
+      {
+        "id": "samet-nangshe",
+        "slug": "samet-nangshe",
+        "name": "Самет Нангше",
+        "lat": 8.23861,
+        "lng": 98.44527,
+        "region": "andaman",
+        "description": "Смотровая площадка на материке с видом на залив Пханг Нга.",
+        "image": null,
+        "count": 1
+      },
+      {
+        "id": "surin",
+        "slug": "surin",
+        "name": "Острова Сурин",
+        "lat": 9.417,
+        "lng": 97.867,
+        "region": "Андаманское море",
+        "description": "Архипелаг Сурин. Отметка обозначает направление, не конкретную остановку программы.",
+        "image": null,
+        "count": 1
+      }
+    ],
+    "facets": {
+      "categories": [
+        {
+          "id": "culture",
+          "name": "Культура и храмы",
+          "count": 1
+        },
+        {
+          "id": "islands",
+          "name": "islands",
+          "count": 1
+        },
+        {
+          "id": "nature",
+          "name": "Природа и национальные парки",
+          "count": 3
+        },
+        {
+          "id": "sea",
+          "name": "Острова и море",
+          "count": 7
+        }
+      ],
+      "durations": [
+        1,
+        2
+      ],
+      "transports": [
+        "Скоростная лодка",
+        "Катамаран",
+        "Минивэн",
+        "",
+        "Speed boat",
+        "Speed catamaran 2 storeys"
+      ],
+      "formats": [
+        "Групповая",
+        "join tour"
+      ]
+    }
+  },
+  "productDetails": [
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_1cdc3b7fc1625ada979ad010",
+        "slug": "andaman-pearls-two-days",
+        "title": "Четыре жемчужины Андамана | Пхи-Пхи: Майа бэй, Острова Д. Бонда, остров цыган",
+        "description": "Откройте четыре жемчужины Андаманского моря! Райские острова, бирюзовая вода, белоснежные пляжи и яркие впечатления в одном незабываемом путешествии!",
+        "descriptionEdited": true,
+        "category": "sea",
+        "image": "/api/catalog-media/76605d971fdc9498e8b9913e78643769947ac0f9889368b2a335e510f90d5646",
+        "imageAlt": "",
+        "status": "on_request",
+        "featuredRank": 100,
+        "variants": [
+          {
+            "id": "v_2e6aed6250e85a4f9ec6d3c6",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_801b6f02629e0c7be2e0f49d6bad",
+            "name": "4 жемчужины Андамана",
+            "description": "4 жемчужины Андамана Deluxe | 2 дня 1 ночь",
+            "duration": "2 дня /1ночь",
+            "days": 2,
+            "transport": "Скоростная лодка",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "phang-nga-bay",
+                "sequence": 1,
+                "visitType": "passage",
+                "required": true,
+                "note": "Залив Пханг Нга и остров Джеймса Бонда",
+                "name": "Залив Пханг Нга",
+                "lat": 8.283333,
+                "lng": 98.6
+              },
+              {
+                "destinationId": "james-bond",
+                "sequence": 2,
+                "visitType": "landing",
+                "required": true,
+                "note": "Залив Пханг Нга и остров Джеймса Бонда",
+                "name": "Джеймс Бонд",
+                "lat": 8.274476,
+                "lng": 98.50109
+              }
+            ],
+            "itinerary": [
+              "Раннее отправление с пирса чалонг на архипелаг",
+              "острова Бида, бухта Ло Сама, и выход на остров Пхи-Пхи Лей (национальный парк)",
+              "остров Пхи-Пхи Лей, бухта Майя (место сьемок \"Пляж\")",
+              "купание в лагуне Пиле",
+              "обзор пещеры \"Викингов\" с лодки",
+              "обзор пляжа с обезьянками с лодки (без высадки)",
+              "Снорклинг в одной из бухт острова Пхи-Пхи Дон",
+              "остров Бамбу (национальный парк)",
+              "обед на острове Пхи-Пхи Дон в ресторане отеля",
+              "Размещение в отеле Andaman Beach resort",
+              "Подьем на смотровую площадку (по желанию)",
+              "Ужин в ресторане отеля",
+              "Тайский бокс/огненное шоу (дополнительная возможность отправится на плавание с биолюминисцентным планктоном на длиннохвостой лодке)",
+              "2-й день. Завтрак и отправление",
+              "Полуостров Раллей, осмотр пещеры Прананг (пещера плодородия)",
+              "Осмотр резиденции короля с лодки (провинция Краби)",
+              "Катание на резиновых каное у острова Хонг",
+              "Острова Джеймса Бонда",
+              "Обед в деревне морских цыган. Остров Паньи",
+              "остров На Ка | пляжный отдых",
+              "возвращение на Пхукет"
+            ],
+            "includes": [
+              "Страховка",
+              "Трансфер туда-обратно с кондиционером",
+              "Англо- и русскоговорящий гид",
+              "Andaman Beach Resort на Phi Phi Don",
+              "Входные сборы национального парка",
+              "2обеда,1ужин,1завтрак",
+              "Напитки,закуски,фрукты на борту"
+            ],
+            "extras": [
+              "Longtail по Pileh Lagoon и к планктону — optional; стоимость уточняется",
+              "На Кхай: гидроциклы,парашют,бар за доплату"
+            ],
+            "conditions": [
+              "Беременным запрещено по буклету",
+              "Погода и уровень воды могут менять программу",
+              "Не брать ценности"
+            ],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_2e6aed6250e85a4f9ec6d3c6_0",
+                "amountMinor": 560000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_2e6aed6250e85a4f9ec6d3c6_1",
+                "amountMinor": 470000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_at_ks_1d",
+        "slug": "a-time-khao-sok-cheow-lan-day",
+        "title": "Као Сок + Чео Лан  | Удивительная Пханг-Нга",
+        "description": "Откройте магию Каосока и озера Чеолан! Изумрудная вода, величественные скалы, древние джунгли и захватывающие пейзажи — незабываемое путешествие в сердце дикой природы Таиланда!",
+        "descriptionEdited": true,
+        "category": "nature",
+        "image": "/api/catalog-media/07d5a438c77540a6c24f72accd727de064ef86a6c9b983e69e32ef3b6b82a58b",
+        "imageAlt": "Буклет A-Time: Као Сок + Чео Лан — 1 день",
+        "status": "on_request",
+        "featuredRank": 20,
+        "variants": [
+          {
+            "id": "v_at_ks_1d_main",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_341cf5e9fca1330ba52cbe98cfd6",
+            "name": "Као Сок и Чео Лан 1 день",
+            "description": "Као Сок + Чео Лан  1 день",
+            "duration": "1 день; 06:30–17:30",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "06:30 · Сбор из отелей",
+              "08:00 · Храм Suwankhuha / храм обезьян",
+              "10:45 · Слоны: катание 30мин и шоу слонёнка",
+              "12:00 · Озеро Чео Лан на длиннохвостой лодке",
+              "13:00 · Обед в плавучем ресторане, тайское сет-меню",
+              "13:30 · Купание и каноэ,1,5часа",
+              "15:30 · Обратно к пирсу; фото у скал Гуйлинь",
+              "17:00 · Смотровая площадка дамбы Чео Лан",
+              "17:30 · Возвращение в отель"
+            ],
+            "includes": [
+              "Трансфер туда-обратно с кондиционером",
+              "Страховка от несчастного случая (пищевое отравление исключено)",
+              "Англо- и русскоговорящий гид",
+              "Обед, напитки, свежие фрукты",
+              "Входные сборы национального парка"
+            ],
+            "extras": [
+              "Возвратный залог за весло500THB"
+            ],
+            "conditions": [
+              "Программа может меняться из-за дороги и погоды",
+              "Для храма одежда закрывает плечи и колени",
+              "Цена из буклета. Срок действия не указан."
+            ],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_ks_1d_main_0",
+                "amountMinor": 240000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_ks_1d_main_1",
+                "amountMinor": 200000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–10 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_editor_90bbdefc-b70f-4b62-a6b5-2041c870e430",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/aedf9a1fed9c05695d739d1bb88d905a7acc73af5c009f9f8e7f1ebcfb51c11d",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_c98d4a99760145153d7b9a74f2a5",
+            "name": "Као Сок и озеро Чео Лан | 2 дня 1 ночь",
+            "description": "размещение в Saichol raft house | standard",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "Выезд из отеля и начало экскурсии",
+              "Катание на слонах",
+              "Храм Suwanna Khuha",
+              "храм Wat Wachiramongkol | храм Рамы 10",
+              "Озеро Чео Лан: прогулка на лодке",
+              "Обед в плавучем ресторане",
+              "Заселение в Saichol Raft бунгало и свободное время",
+              "Ужин",
+              "2-й день. Утреннее сафари на озере",
+              "Завтрак в ресторане",
+              "Выезд из отеля, прогулка на лодке (longtail)",
+              "Сплав по реке на бамбуковых плотах (джунгли)",
+              "Храм Wanaram | кормление рыб",
+              "обед на озере Као Сок",
+              "Смотровая площадка на национальный парк Као Сок",
+              "Горячие источники",
+              "Возвращение на пхукет"
+            ],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_d2463e9b95b149449a1cffdf",
+                "amountMinor": 500000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_97cf192f3b41aa434e39d010",
+                "amountMinor": 460000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "от 3 до 9 лет",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_editor_bd684e74-d263-4189-ae40-0a26f4f60b18",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/9ffbfdf0a42dd39ef34c1990d1f8636f33156ea19abb20a52fa86fdd8b7aec7e",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_2f14ef94b35712f23141982024a7",
+            "name": "Као Сок, Чео Лан и Самет Нангше | 2 дня 1 ночь",
+            "description": "Озеро Чео Лан, ночь в плавучих бунгало и смотровая Самет Нангше. Размещение с вентилятором или кондиционером.",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "Посещение храма Рая и Ада",
+              "Слоны | катание и шоу Слоненка",
+              "Озеро Чеолан | катание на длиннохвостой лодке (лонгтейл) по пути к бунгало",
+              "Традиционный тайский обед в плавучем ресторане озера Чеолан",
+              "Размещение в плавучих бунгало Laguna raft house | плавание, катание на каное (есть возвратный депозит)",
+              "Вечернее сафари по озеру",
+              "Ужин и свободное время",
+              "2-й день. 5-00 Утреннее путешествие на лонгтейле",
+              "Завтрак в ресторане",
+              "Местная достопримечательность озера Гуилинь",
+              "Смотровая площадка на озеро Чеолан",
+              "Храм Wat Wachiramongkol | храм Рамы 10",
+              "Обед в деревне морских цыган",
+              "Храм Суванкуха | обезьяны",
+              "Смотровая Samet Nangshe",
+              "Возвращение на Пхукет по отелям"
+            ],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_395623d0d232821b67a84914",
+                "amountMinor": 650000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_676c1e5220a239425a2e174a",
+                "amountMinor": 590000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "от 3 до 9 лет",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_seastar_surin_daytrip",
+        "slug": "seastar-surin-daytrip",
+        "title": "Суринские острова | деревня Мокенов",
+        "description": "Суринские острова — рай с белоснежными пляжами, бирюзовым морем и ярким подводным миром. Снорклинг, коралловые рифы и нетронутая природа Таиланда!",
+        "descriptionEdited": true,
+        "category": "islands",
+        "image": "/api/catalog-media/48687c1836fe7889ab51e8b6c55e2516bc5b00a363c713ccba3549cc29ede9c2",
+        "imageAlt": "",
+        "status": "on_request",
+        "featuredRank": 999,
+        "variants": [
+          {
+            "id": "v_editor_648cbff0-2ec4-4de7-8ed8-5269a35d723c",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/a025688be3f659eab2a4f2b99fb1796c6baf04e79db939068f558e8ec0d1f25f",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_ab46b9d9e10ede0adfb728c3ffcc",
+            "name": "Surin Islands 2 days 1 day",
+            "description": "Суринские острова — рай с белоснежными пляжами, бирюзовым морем и ярким подводным миром. Снорклинг, коралловые рифы и нетронутая природа Таиланда! ",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "8-00 Прибытие на пирс Намкем (namkhem marina)",
+              "Отправление на Суринские острова",
+              "10-20 Снорклинг на Чон Кад и визит в деревню морских цыган Мокен",
+              "12-00 Ланч в национальном парке",
+              "13-30 Заселение в национальный парк в палаточный лагерь",
+              "16-30 прогулка по Кратинг. Закат",
+              "19-00 Ужин. Отдых",
+              "2-й день. 8-00 Завтрак",
+              "9-00 Отдых на пляже Май Нгам",
+              "12-обед в национальном парке",
+              "Снорклинг и купание в бухтах Бон и Май Яй",
+              "Снорклинг и купание в заливе Пайнапл",
+              "15-30 отправление",
+              "17-00 Возвращение и отправление по отелям с пирса Намкем (namkhem marina)"
+            ],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_45988cdd413e43f3dcd51342",
+                "amountMinor": 650000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_fab1ee9c472273877f3c1961",
+                "amountMinor": 490000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-29",
+                "validUntil": null,
+                "conditions": "от 3х до 9ти лет",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_editor_b13faf32-b253-4338-825b-e98c1058cdf0",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/74c1becf88377ef1c7f940293542644a8397ff1530db56e0ac9d8cb599ef6006",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_ad010ad2ee628698336a9ea2b50f",
+            "name": "Суринские острова 3 дня 2 ночи",
+            "description": "Суринские острова — рай с белоснежными пляжами, бирюзовым морем и ярким подводным миром. Снорклинг, коралловые рифы и нетронутая природа Таиланда!",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "8-00 Прибытие на пирс Намкем (namkhem marina)",
+              "9-00 Отправление на Суринские острова",
+              "10-20 Снорклинг на Чон Кад и визит в деревню морских цыган Мокен",
+              "12-00 Ланч в национальном парке",
+              "Снорклинг и купание в бухтах Бон и Май Яй",
+              "Снорклинг и купание в заливе Пайнапл",
+              "2-й день. 8-00 Завтрак",
+              "Путешествие на длиннохвостой лодке по суринским островам",
+              "3-й день. 8-00 Завтрак",
+              "9-00 Отдых на пляже Май Нгам"
+            ],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_195f5dbc7b503ba3adbcf410",
+                "amountMinor": 800000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_d60d93d4c0381051ae5152df",
+                "amountMinor": 600000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "от 3 до 9 лет",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_seastar_surin_daytrip_catamaran_2_storeys",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_04590b559cec7d35597babfdcbda",
+            "name": "Surin islands Speedboat 1 day tour",
+            "description": "Суринские острова — рай с белоснежными пляжами, бирюзовым морем и ярким подводным миром. Снорклинг, коралловые рифы и нетронутая природа Таиланда!",
+            "duration": "daytrip",
+            "days": 1,
+            "transport": "Speed catamaran 2 storeys",
+            "format": "join tour",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "surin",
+                "sequence": 1,
+                "visitType": "conditional",
+                "required": false,
+                "note": "Сурин — направление программы. Подробный маршрут не указан в договоре.",
+                "name": "Острова Сурин",
+                "lat": 9.417,
+                "lng": 97.867
+              }
+            ],
+            "itinerary": [
+              "8-30 Прибытие на пирс Намкем (namkhem marina)",
+              "Отправление на Суринские острова",
+              "Снорклинг на Чон Кад и визит в деревню морских цыган Мокен",
+              "12-00 Ланч в национальном парке",
+              "Снорклинг и купание в бухтах Бон и Май Яй",
+              "Снорклинг и купание в заливе Пайнапл",
+              "15-30 отправление",
+              "17-00 Отправление по отелям с пирса Намкем (namkhem marina)"
+            ],
+            "includes": [
+              "Seastar contract: included Towel",
+              "Seastar contract: included Fins"
+            ],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_surin_d0bab08dd02741b8c41c7d5b_v_seastar_surin_daytrip_catamaran_2_storeys_adult",
+                "amountMinor": 300000,
+                "currency": "THB",
+                "unit": "person",
+                "audience": "adult",
+                "validFrom": "2026-10-15",
+                "validUntil": "2027-05-15",
+                "conditions": "Цена за человека за программу.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_surin_d0bab08dd02741b8c41c7d5b_v_seastar_surin_daytrip_catamaran_2_storeys_child",
+                "amountMinor": 230000,
+                "currency": "THB",
+                "unit": "person",
+                "audience": "child",
+                "validFrom": "2026-10-15",
+                "validUntil": "2027-05-15",
+                "conditions": "Детский тариф: 4–11 лет. Цена за человека за программу.",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_seastar_surin_daytrip_speedboat",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/7d92eb9197b730f4c6e82587d33e298aa4ea114e57bec1c9b63a17ca95aba8dc",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_bd4087d1b8c075b17a5204445904",
+            "name": "Surin Islands Catamaran 1 day tour",
+            "description": "Суринские острова — рай с белоснежными пляжами, бирюзовым морем и ярким подводным миром. Снорклинг, коралловые рифы и нетронутая природа Таиланда!",
+            "duration": "daytrip",
+            "days": 1,
+            "transport": "Speed boat",
+            "format": "join tour",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "surin",
+                "sequence": 1,
+                "visitType": "conditional",
+                "required": false,
+                "note": "Сурин — направление программы. Подробный маршрут не указан в договоре.",
+                "name": "Острова Сурин",
+                "lat": 9.417,
+                "lng": 97.867
+              }
+            ],
+            "itinerary": [
+              "8-30 Прибытие на пирс Намкем (namkhem marina)",
+              "9-00 Отправление на Суринские острова",
+              "10-20 Снорклинг на Чон Кад и визит в деревню морских цыган Мокен",
+              "12-00 Ланч в национальном парке",
+              "13-30 Заселение в бунгало (национальный парк)",
+              "Снорклинг и купание в бухтах Бон и Май Яй",
+              "Снорклинг и купание в заливе Пайнапл",
+              "15-30 отправление",
+              "17-00 Возвращение и отправление по отелям с пирса Намкем (namkhem marina)"
+            ],
+            "includes": [
+              "Seastar contract: included Towel",
+              "Seastar contract: included Fins"
+            ],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_surin_d0bab08dd02741b8c41c7d5b_v_seastar_surin_daytrip_speedboat_adult",
+                "amountMinor": 330000,
+                "currency": "THB",
+                "unit": "person",
+                "audience": "adult",
+                "validFrom": "2026-10-15",
+                "validUntil": "2027-05-15",
+                "conditions": "Цена за человека за программу.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_surin_d0bab08dd02741b8c41c7d5b_v_seastar_surin_daytrip_speedboat_child",
+                "amountMinor": 260000,
+                "currency": "THB",
+                "unit": "person",
+                "audience": "child",
+                "validFrom": "2026-10-15",
+                "validUntil": "2027-05-15",
+                "conditions": "Детский тариф: 4–11 лет. Цена за человека за программу.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_da928396eab85462af9e1007",
+        "slug": "racha-coral",
+        "title": "Рача и Корал | 1 или 2 дня",
+        "description": "Пляжный день на двух островах с обедом и снорклингом.",
+        "category": "sea",
+        "image": "/api/catalog-media/1df674961f0e09ba793eb678a05bce48edc195bd72f521d9b884d6d8f17aaef5",
+        "imageAlt": "Бухта острова Рача Яй",
+        "status": "on_request",
+        "featuredRank": 3,
+        "variants": [
+          {
+            "id": "v_315b332999b050329c7d848a",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_a5ccffc6fbd6de5e380af50ea979",
+            "name": "Рача и Корал | один день",
+            "description": "Пляжный день на двух островах с обедом и снорклингом.\n",
+            "duration": "1 день",
+            "days": 1,
+            "transport": "Скоростная лодка",
+            "format": "По запросу",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "racha-yai",
+                "sequence": 1,
+                "visitType": "landing",
+                "required": true,
+                "note": "Рача: пляж и снорклинг",
+                "name": "Рача Яй",
+                "lat": 7.600329,
+                "lng": 98.365615
+              },
+              {
+                "destinationId": "coral",
+                "sequence": 2,
+                "visitType": "landing",
+                "required": true,
+                "note": "Корал: отдых на пляже",
+                "name": "Корал",
+                "lat": 7.74348,
+                "lng": 98.37244
+              }
+            ],
+            "itinerary": [
+              "Пирс Чалонг: отправление",
+              "остров Рача: пляж и снорклинг, прогулка поострову",
+              "Обед на острове Рача",
+              "остров Корал: отдых на пляже",
+              "возвращение на пирс"
+            ],
+            "includes": [
+              "Трансфер туда и обратно",
+              "Кофе, чай, прохладительные напитки и фрукты",
+              "Обед",
+              "Маска, трубка и спасательный жилет",
+              "Русскоязычный и англоязычный гид",
+              "Скоростная лодка и страхование"
+            ],
+            "extras": [
+              "Пляжные активности на Корале оплачиваются отдельно."
+            ],
+            "conditions": [
+              "Детский тариф: 3-10 лет.",
+              "Цена действует до 31 октября 2026 года. Доступность подтвердим для вашей даты.",
+              "Порядок остановок и программа могут меняться из-за погоды и уровня воды."
+            ],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_3abcdaeef3b2a891",
+                "label": "Рача + Корал · 1 день",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": []
+              }
+            ],
+            "rates": []
+          },
+          {
+            "id": "v_editor_725b2204-9b11-46ca-aa47-dd52a91e04a1",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/b89e7383ab1e9707f04d6b0d2adb0bc8e52d445dc936bbd902d09ca810c702f0",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_e8225af17589789eb42f4d10957a",
+            "name": "Рача и Корал | 2 дня 1 ночь (бунгало с кондиционером)",
+            "description": "ночь в отеле Bungalow Raya Resort (бунгало с кондиционером)",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "Пирс Чалонг: отправление",
+              "остров Рача: пляж и снорклинг, прогулка поострову",
+              "Обед на острове Рача",
+              "заселение в Bungalow Raya Resort",
+              "ужин в ресторане",
+              "2-й день. остров Корал: отдых на пляже",
+              "Возвращение на Пхукет"
+            ],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_ff877ab4c9e0a7d128727ff4",
+                "amountMinor": 370000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_d2781e6ab0322134aed87869",
+                "amountMinor": 340000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_editor_97af48c7-addb-47df-88ce-7fe7f2d853ef",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/f95ca1e58ee0ac1aba59a24eaabdc4eaf24701be69157169af7d106362f7bdbd",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_8bc0d487c5dc3b33c70bd8fcf4e6",
+            "name": "Рача и Корал | 2 дня 1 ночь (бунгало с кондиционером) + Дайвинг",
+            "description": "Включает полноценный дайвинг у острова Рача в программу",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "Пирс Чалонг: отправление"
+            ],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_561f9acad68a26a541595a0e",
+                "amountMinor": 470000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_editor_afc11133-7a5f-4b10-a71d-ad948273b76a",
+            "runningDays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ],
+            "image": "/api/catalog-media/85e718ebb3d788a73b227119b0f2d5b15dad017dbd9d0b81feba50d90668366c",
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_7c33d7e7aca41814400a021441ab",
+            "name": "Рача и Корал | 2 дня 1 ночь (бунгало с вентилятором)",
+            "description": "ночь в отеле Bungalow Raya Resort (бунгало с вентилятором)",
+            "duration": "",
+            "days": 1,
+            "transport": "",
+            "format": "",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "Пирс Чалонг: отправление",
+              "остров Рача: пляж и снорклинг, прогулка поострову",
+              "Обед на острове Рача",
+              "заселение в Bungalow Raya Resort",
+              "ужин в ресторане",
+              "2-й день. остров Корал: отдых на пляже",
+              "Возвращение на Пхукет"
+            ],
+            "includes": [],
+            "extras": [],
+            "conditions": [],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_b2c49a8303d5b92cb8bb5e77",
+                "amountMinor": 270000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__price_4ef261e904195082b510b422",
+                "amountMinor": 240000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-28",
+                "validUntil": null,
+                "conditions": "от 3 до 9 лет",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_7cbe8b01189d5eaca6d50242",
+        "slug": "phi-phi-paradise",
+        "title": "Пхи-Пхи | на катамаране",
+        "description": "Майя Бэй, лагуна Пиле и Бамбу на двухпалубном катамаране",
+        "descriptionEdited": true,
+        "category": "sea",
+        "image": "/api/catalog-media/151f6324fed171017eae3205e252af4dd99147e5cbd8459a8ed3e75ccd665c47",
+        "imageAlt": "Майя Бэй, Пхи-Пхи",
+        "status": "on_request",
+        "featuredRank": 1,
+        "variants": [
+          {
+            "id": "v_38a70ad445c25c58b0496033",
+            "runningDays": [
+              1,
+              3,
+              5
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_77461c16ccedee8be1ef05d9ef8a",
+            "name": "Пхи-Пхи на катамаране с ранним выездом",
+            "description": "Майя Бэй, лагуна Пиле, Пхи-Пхи Дон и Бамбу",
+            "duration": "1 день",
+            "days": 1,
+            "transport": "Катамаран",
+            "format": "По запросу",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "phi-phi-leh",
+                "sequence": 1,
+                "visitType": "conditional",
+                "required": false,
+                "note": "Вариант включает отдельные точки острова. Смотрите программу: высадка, купание и осмотр различаются.",
+                "name": "Пхи-Пхи Ле",
+                "lat": 7.683056,
+                "lng": 98.766111
+              },
+              {
+                "destinationId": "phi-phi-don",
+                "sequence": 2,
+                "visitType": "landing",
+                "required": true,
+                "note": "Пхи-Пхи Дон: обед и свободное время",
+                "name": "Пхи-Пхи Дон",
+                "lat": 7.74433,
+                "lng": 98.78112
+              }
+            ],
+            "itinerary": [
+              "Отправление из Boat Lagoon",
+              "Острова Бида и бухта Ло Сама",
+              "Майя Бэй | прогулка по национальному парку",
+              "Лагуна Пиле | купание",
+              "Пещера Викингов и Monkey Beach | осмотр",
+              "Снорклинг на территории архипелага",
+              "о. Пхи-Пхи Дон: обед и свободное время",
+              "о. Бамбу: пляж и купание",
+              "Возвращение на Пхукет"
+            ],
+            "includes": [
+              "Обед на Пхи-Пхи Дон",
+              "Чай и кофе на борту",
+              "Wi-Fi на катамаране"
+            ],
+            "extras": [
+              "Условия трансфера, национальных парков и дополнительных активностей подтвердим до оплаты."
+            ],
+            "conditions": [
+              "Рабочие дни: понедельник, среда, пятница. Начало программы: 07:30; время трансфера согласуем отдельно.",
+              "Детский тариф - 2 200 ฿. Возрастную границу нужно подтвердить при заявке.",
+              "Порядок остановок и программа могут меняться из-за погоды и уровня воды."
+            ],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_2bf23ab96d94e692",
+                "label": "Катамаран · 1 день",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_38a70ad445c25c58b0496033_0",
+                "optionKey": "opt_2bf23ab96d94e692",
+                "amountMinor": 290000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_38a70ad445c25c58b0496033_1",
+                "optionKey": "opt_2bf23ab96d94e692",
+                "amountMinor": 210000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Возрастные условия детского тарифа подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_94abb867f3935f649b93980e",
+        "slug": "james-bond-catamaran",
+        "title": "Джеймс Бонд | на катамаране",
+        "description": "Залив Пханг Нга, острова Naka Yai и Rang Yai.",
+        "category": "sea",
+        "image": "/api/catalog-media/74daa63f31b38f5bfe4668abab4f9f1b1891eb79ee644a24928ac030894979ad",
+        "imageAlt": "Известняковые скалы залива Пханг Нга",
+        "status": "on_request",
+        "featuredRank": 2,
+        "variants": [
+          {
+            "id": "v_5b98f40eaa4e55718f927d3d",
+            "runningDays": [
+              1,
+              3,
+              5
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_a63e2c7f01c23040d26d5ca91f3c",
+            "name": "Катамаран · залив Пханг Нга",
+            "description": "Только по Средам",
+            "duration": "1 день",
+            "days": 1,
+            "transport": "Катамаран",
+            "format": "По запросу",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "phang-nga-bay",
+                "sequence": 1,
+                "visitType": "passage",
+                "required": true,
+                "note": "Залив Пханг Нга и остров Джеймса Бонда",
+                "name": "Залив Пханг Нга",
+                "lat": 8.283333,
+                "lng": 98.6
+              },
+              {
+                "destinationId": "james-bond",
+                "sequence": 2,
+                "visitType": "landing",
+                "required": true,
+                "note": "Залив Пханг Нга и остров Джеймса Бонда",
+                "name": "Джеймс Бонд",
+                "lat": 8.274476,
+                "lng": 98.50109
+              }
+            ],
+            "itinerary": [
+              "Трансфер из Отеля",
+              "7-30 | Boat Lagoon | отправление",
+              "Залив Пханг-нга, остров Панак",
+              "Острова Джеймса Бонда",
+              "катание на каное возле острова Хонг",
+              "Деревня морских цыган, остров Паньи | морская прогулка вокруг",
+              "прогулка по деревне и обед в ресторане деревни Паньи",
+              "остров Нака Яй| пляжный отдый",
+              "остров Ранг Яй | пляжный отдых",
+              "16-00 | Возвращение на Пхукет"
+            ],
+            "includes": [],
+            "extras": [],
+            "conditions": [
+              "Начало программы в 07:30.",
+              "Стоимость, доступные даты и окончательный состав услуг подтвердим перед бронированием.",
+              "Порядок остановок и программа могут меняться из-за погоды и уровня воды."
+            ],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_772978c5c2dc3b3b",
+                "label": "Катамаран · 1 день",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_5b98f40eaa4e55718f927d3d_0",
+                "optionKey": "opt_772978c5c2dc3b3b",
+                "amountMinor": 270000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_5b98f40eaa4e55718f927d3d_1",
+                "optionKey": "opt_772978c5c2dc3b3b",
+                "amountMinor": 210000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Возрастные условия детского тарифа подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_at_kl_safari_1d",
+        "slug": "a-time-khao-lak-safari",
+        "title": "Каолак Сафари - 1 day standard",
+        "description": "Каолак Сафари — полный день",
+        "descriptionEdited": true,
+        "category": "nature",
+        "image": "/api/catalog-media/62f71629a2452f8fd32fb2414c42e4c08c695d065e8fa403c5df11c2a5ac33a0",
+        "imageAlt": "Буклет A-Time: Каолак Сафари — полный день",
+        "status": "on_request",
+        "featuredRank": 20,
+        "variants": [
+          {
+            "id": "v_at_kl_safari_1d_main",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_85d8b1bd2fd5bcbaa71df7a6b9a5",
+            "name": "Каолак Сафари - 1 день",
+            "description": "Каолак Сафари — полный день",
+            "duration": "1 день;07:00–16:00",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "07:00 · Сбор из отелей",
+              "08:00 · Мост Сарасин",
+              "09:00 · Пещерный храм / храм обезьян",
+              "10:00 · Катание на слонах по реке30мин, шоу и душ слонёнка",
+              "10:40 · Плантации: ананасы, бананы, каучук, масличная пальма; фрукты/кофе/чай/вода",
+              "12:00 · Тайский обед",
+              "13:00 · Бамбуковый рафтинг",
+              "14:30 · Купание у водопада",
+              "15:30 · Морские черепахи",
+              "16:00 · Возвращение в отель"
+            ],
+            "includes": [
+              "Трансфер туда-обратно",
+              "Страховка от несчастного случая",
+              "Свежие фрукты",
+              "Напитки",
+              "Англо- и русскоговорящий гид",
+              "Обед",
+              "Входные сборы национального парка"
+            ],
+            "extras": [],
+            "conditions": [
+              "Программа может меняться из-за дороги и погоды",
+              "Не брать ненужные/ценные вещи: ответственность за потерю/повреждение исключена по буклету",
+              "Цена из буклета. Срок действия не указан."
+            ],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_kl_safari_1d_main_0",
+                "amountMinor": 160000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_kl_safari_1d_main_1",
+                "amountMinor": 130000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_at_city_ab",
+        "slug": "a-time-phuket-city",
+        "title": "Обзорная экскурсия по Пхукету — City Tour A / B",
+        "description": "Обзорная экскурсия по Пхукету — City Tour A / B",
+        "descriptionEdited": true,
+        "category": "culture",
+        "image": "/api/catalog-media/5de877385e21625325bda8e7acdb76bb535e6376359a290caab35497c8723208",
+        "imageAlt": "Буклет A-Time: Обзорная экскурсия по Пхукету — City Tour A / B",
+        "status": "on_request",
+        "featuredRank": 20,
+        "variants": [
+          {
+            "id": "v_at_city_ab_a",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_23433e219b357d0e125e9c9bf41e",
+            "name": "Half Day / no shopping",
+            "description": "Обзорная экскурсия по Пхукету — City Tour A / B",
+            "duration": "6 часов",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "08:30 · Встреча в отеле",
+              "09:00 · Karon Viewpoint: Kata Noi, Kata, Karon",
+              "09:30 · Windmill Viewpoint",
+              "10:00 · Promthep Cape",
+              "10:30 · Рынок морских цыган Chao Le",
+              "11:00 · Кормление слонёнка, фото",
+              "12:00 · Большой Будда",
+              "12:40 · Wat Chalong",
+              "13:00 · Улица тайского бокса, обзор",
+              "13:20 · Phuket Old Town",
+              "13:40 · Rang Hill, обезьяны",
+              "14:30 · Отель"
+            ],
+            "includes": [
+              "Трансфер туда-обратно с кондиционером",
+              "Страховка от несчастного случая (пищевое отравление исключено)",
+              "Англо- и русскоговорящий гид",
+              "Входные сборы национального парка (так указано в буклете)"
+            ],
+            "extras": [
+              "Питание не заявлено во включениях"
+            ],
+            "conditions": [
+              "Программа может меняться из-за дороги и погоды",
+              "Для храма закрыть плечи и колени",
+              "Вариант B: минимум6человек",
+              "Цена из буклета. Срок действия не указан."
+            ],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_city_ab_a_0",
+                "amountMinor": 100000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_city_ab_a_1",
+                "amountMinor": 70000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_at_city_ab_b",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_9a866a64a8beb9559090a192c581",
+            "name": "Sunday only + local market",
+            "description": "Обзорная экскурсия по Пхукету — City Tour A / B",
+            "duration": "8 часов",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "11:00 · Встреча в отеле",
+              "12:00 · Karon Viewpoint",
+              "12:30 · Windmill",
+              "13:00 · Promthep Cape",
+              "13:30 · Chao Le",
+              "14:00 · Кормление слонёнка, фото",
+              "14:20 · Большой Будда",
+              "15:30 · Wat Chalong",
+              "16:20 · Улица тайского бокса",
+              "16:50 · Rang Hill, обезьяны",
+              "17:40 · Old Town и воскресный рынок",
+              "19:00 · Выезд в отель",
+              "20:00 · Прибытие в отель"
+            ],
+            "includes": [
+              "Трансфер туда-обратно с кондиционером",
+              "Страховка от несчастного случая (пищевое отравление исключено)",
+              "Англо- и русскоговорящий гид",
+              "Входные сборы национального парка (так указано в буклете)"
+            ],
+            "extras": [
+              "Питание не заявлено во включениях"
+            ],
+            "conditions": [
+              "Программа может меняться из-за дороги и погоды",
+              "Для храма закрыть плечи и колени",
+              "Вариант B: минимум6человек",
+              "Воскресенье. Минимум 6 человек.",
+              "Цена из буклета. Срок действия не указан."
+            ],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_city_ab_b_0",
+                "amountMinor": 100000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_city_ab_b_1",
+                "amountMinor": 70000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_at_ttoa_1d",
+        "slug": "a-time-treasures-andaman",
+        "title": "Сокровища Андамана — 1 день",
+        "description": "Сокровища Андамана — 1 день",
+        "descriptionEdited": true,
+        "category": "sea",
+        "image": "/api/catalog-media/ab3e6e4b2ba1b4a025880fa0d4bb28937a54c57f19514af13f277e97cf2f3e4c",
+        "imageAlt": "Буклет A-Time: Сокровища Андамана — 1 день",
+        "status": "on_request",
+        "featuredRank": 20,
+        "variants": [
+          {
+            "id": "v_at_ttoa_1d_main",
+            "runningDays": [
+              1,
+              5
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_8ea42a00445a9c59b041d3f9859a",
+            "name": "Сокровища Андамана — 1 день",
+            "description": "Сокровища Андамана — 1 день",
+            "duration": "1день/speedboat;05:00–18:30+трансфер",
+            "days": 1,
+            "transport": "Скоростная лодка",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "5-00 Ранний выезд из отеля до пирса Чалонг",
+              "07:00 · Выход в Phang Nga Bay",
+              "08:00 · James Bond, Khao Tapoo,Khao Ping Khan",
+              "09:00 · Обзор скал у Panak",
+              "09:20 · Каноэ Hong",
+              "10:40 · Phra Nang cave/Railay beach",
+              "11:30 Архипелаг Пхи-Пхи",
+              "12:30 · Снорклинг/купание Ton Sai и обед на острове Пхи-Пхи Дон",
+              "14:00 · Обзор пляжа с обезьянками с лодки (без высадки)",
+              "14:20 · обзор пещеры Викингов с лодки,",
+              "Pileh Lagoon | купание",
+              "15:00 · Maya Bay",
+              "15:30 · Bamboo Island",
+              "17:00 · Снорклинг у острова Майтон",
+              "18:30 · отправление обратно на Пхукет",
+              "возвращение по отелям"
+            ],
+            "includes": [
+              "Трансфер туда-обратно с кондиционером",
+              "Страховка от несчастного случая (пищевое отравление исключено)",
+              "Англо- и русскоговорящий гид",
+              "Приветственный напиток и лёгкий перекус на пирсе",
+              "Speedboat со страховкой",
+              "Маска,трубка,жилет",
+              "Напитки/фрукты на борту",
+              "Обед",
+              "Входные сборы национального парка"
+            ],
+            "extras": [],
+            "conditions": [
+              "Беременным не рекомендовано",
+              "Программа может меняться из-за уровня воды и погоды",
+              "Не брать ценности",
+              "Провоз и использование power bank на speedboat запрещены по буклету",
+              "Цена из буклета. Срок действия не указан."
+            ],
+            "earliestDate": null,
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_ttoa_1d_main_0",
+                "amountMinor": 410000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_at_ttoa_1d_main_1",
+                "amountMinor": 360000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_e385a3cd21ba55fa86507676",
+        "slug": "krabi-catamaran",
+        "title": "Краби | на катамаране",
+        "description": "Остров Лао Ладинг и лагуна и пляжи,смотровая площадка острова Хонг. Смотровая острова Нок.",
+        "descriptionEdited": true,
+        "category": "sea",
+        "image": "/api/catalog-media/ec82e1a4f0ae3246b1645fedc226f426f7a4471c3482884133e7a724d4185d2d",
+        "imageAlt": "",
+        "status": "on_request",
+        "featuredRank": 100,
+        "variants": [
+          {
+            "id": "v_396ca1df82695dcbb96d8e40",
+            "runningDays": [
+              2,
+              4,
+              6
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_a18954fb3f0217af01393899d2ab",
+            "name": "Краби PRO | на катамаране",
+            "description": "Живописные острова. Небольшие уютные пляжи окруженные отвесными скалами покрытыми тропической зеленью.",
+            "duration": "1 день",
+            "days": 1,
+            "transport": "Катамаран",
+            "format": "По запросу",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "Boat Lagoon: отправление",
+              "Лао Ладинг: пляж и купание",
+              "Лагуна Хонг | прогулка на катамаране",
+              "Остров Хонг: пляж и смотровая",
+              "смотровая острова Хонг 360*",
+              "остров Нок | подьем на смотровую",
+              "остров Яо | песчаная коса Лаем Хад",
+              "17-00 Возвращение в марину."
+            ],
+            "includes": [],
+            "extras": [],
+            "conditions": [
+              "Начало программы в 07:30; время трансфера согласуем отдельно.",
+              "Стоимость, доступные даты и окончательный состав услуг подтвердим перед бронированием.",
+              "Порядок остановок и программа могут меняться из-за погоды и уровня воды."
+            ],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_485a1d335c3c91e2",
+                "label": "Катамаран · 1 день",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_396ca1df82695dcbb96d8e40_0",
+                "optionKey": "opt_485a1d335c3c91e2",
+                "amountMinor": 290000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_396ca1df82695dcbb96d8e40_1",
+                "optionKey": "opt_485a1d335c3c91e2",
+                "amountMinor": 210000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-12",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Возрастные условия детского тарифа подтверждаются до бронирования.",
+                "supplements": [
+                  "Некоторые районы требуют доплаты за автомобиль/минивэн, не за человека. Као Лак: 3 000–5 000 ฿ за автомобиль. Состав включённых услуг и точную доплату согласуем до бронирования."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_e340acb314a559f4b49a6e22",
+        "slug": "phang-nga-skywalk",
+        "title": "ОГО! Удивительная Пханг-Нга",
+        "description": "Самет Нангше, мангры и Май Кхао. Выбирайте обычную смотровую или Skywalk.",
+        "category": "nature",
+        "image": "/api/catalog-media/4604c130af1385811243c3e1ca2c61ff42bc3dd105d8a9455f5a1a6c48542a63",
+        "imageAlt": "Известняковые скалы залива Пханг Нга",
+        "status": "on_request",
+        "featuredRank": 100,
+        "variants": [
+          {
+            "id": "v_00d8c531ec5b54d09dcbad0e",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_936f98c0eff5ead8063970c3ff8b",
+            "name": "Со смотровой Самет Нангше",
+            "description": "Ого! Панг-Нга VIP + пляж с самолётами",
+            "duration": "1день;06:30–17:00",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [
+              {
+                "destinationId": "samet-nangshe",
+                "sequence": 1,
+                "visitType": "landing",
+                "required": true,
+                "note": "Самет Нангше: смотровая площадка",
+                "name": "Самет Нангше",
+                "lat": 8.23861,
+                "lng": 98.44527
+              }
+            ],
+            "itinerary": [
+              "06:30 · Сбор из отелей",
+              "07:30 · Mai Khao / Airplane Beach",
+              "09:30 · Samet Nangshe viewpoint, сок",
+              "10:40 · Пещерный храм / храм обезьян",
+              "11:30 · Мангры на longtail",
+              "13:00 · Обед из морепродуктов, Muslim Village / Sea View Restaurant",
+              "14:30 · Храм ада и рая",
+              "15:00 · Слоны по реке 30мин, шоу, душ и фото; фрукты,кофе,чай,вода",
+              "16:00 · Купание у водопада",
+              "17:00 · Отель"
+            ],
+            "includes": [
+              "Трансфер туда-обратно",
+              "Страховка",
+              "Фрукты",
+              "Напитки",
+              "Обед",
+              "Англо- и русскоговорящий гид"
+            ],
+            "extras": [],
+            "conditions": [
+              "Программа может меняться из-за дороги и погоды",
+              "Для храма закрыть плечи и колени",
+              "Цена из буклета. Срок действия не указан."
+            ],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_b25df045eef7e397",
+                "label": "Со смотровой Самет Нангше",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": []
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_00d8c531ec5b54d09dcbad0e_0",
+                "optionKey": "opt_b25df045eef7e397",
+                "amountMinor": 350000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_00d8c531ec5b54d09dcbad0e_1",
+                "optionKey": "opt_b25df045eef7e397",
+                "amountMinor": 250000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          },
+          {
+            "id": "v_71922332029552a0bbe613cf",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_45021bd42dd9a66c4d91f255df42",
+            "name": "Со стеклянным Skywalk",
+            "description": "Ого! Панг-Нга + пляж с самолётами + Skywalk",
+            "duration": "1день;06:30–17:00",
+            "days": 1,
+            "transport": "Минивэн",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "06:30 · Сбор из отелей",
+              "07:30 · Mai Khao / Airplane Beach",
+              "09:30 · Samet Nangshe BEYOND SKYWALK, сок",
+              "10:40 · Пещерный храм / храм обезьян",
+              "11:30 · Мангры на longtail",
+              "13:00 · Обед из морепродуктов, Muslim Village / Sea View Restaurant",
+              "14:30 · Храм Ада и Рая",
+              "15:00 · Слоны по реке30мин, шоу, душ и фото; фрукты,кофе,чай,вода",
+              "16:00 · Купание у водопада",
+              "17:00 · Отель"
+            ],
+            "includes": [
+              "Трансфер туда-обратно",
+              "Страховка",
+              "Фрукты",
+              "Напитки",
+              "Обед",
+              "Англо- и русскоговорящий гид",
+              "Сок в Samet Nangshe viewpoint"
+            ],
+            "extras": [
+              "Условия депозита Skywalk уточняются."
+            ],
+            "conditions": [
+              "Программа может меняться из-за дороги и погоды",
+              "Для храма закрыть плечи и колени",
+              "Цена из буклета. Срок действия не указан."
+            ],
+            "earliestDate": null,
+            "priceOptions": [
+              {
+                "key": "opt_f86a921701bbbe47",
+                "label": "Со стеклянным Skywalk",
+                "serviceDateFrom": null,
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования."
+                ],
+                "supplements": []
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_71922332029552a0bbe613cf_0",
+                "optionKey": "opt_f86a921701bbbe47",
+                "amountMinor": 250000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_71922332029552a0bbe613cf_1",
+                "optionKey": "opt_f86a921701bbbe47",
+                "amountMinor": 210000,
+                "currency": "THB",
+                "unit": "за ребёнка 4–9 лет",
+                "audience": "child",
+                "validFrom": "2026-10-22",
+                "validUntil": null,
+                "conditions": "Цена из буклета. Срок действия не указан.",
+                "supplements": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "releaseId": "rel_edit_2d61f89e3080c4116cdeed73",
+      "tour": {
+        "id": "p_dd70e1051d36596481a18438",
+        "slug": "similan-early",
+        "title": "Симиланы: Стандарт и EARLY BIRD (ранний выезд)",
+        "description": "Пляжи и снорклинг на Симиланах. Ранний и стандартный варианты выезда.",
+        "category": "sea",
+        "image": "/api/catalog-media/1fd8111da97f9d3806ce44801076fa89c7feeb003e9c2d4bfcaa8c262f478ece",
+        "imageAlt": "обложка Симиланы",
+        "status": "on_request",
+        "featuredRank": 100,
+        "variants": [
+          {
+            "id": "v_8b58f2a25672504db4722f01",
+            "runningDays": null,
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_3d88846b44b9adbe94a6314f1516",
+            "name": "Стандартный выезд",
+            "description": "Симиланские острова — Standard 1 день",
+            "duration": "1день/speedboat",
+            "days": 1,
+            "transport": "Скоростная лодка",
+            "format": "Групповая",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "05:30–07:30 · Отель→Sarasin pier;регистрация,завтрак",
+              "08:00 · Гид и инструктаж",
+              "09:00–09:30 · Выход к Koh8,Donald Duck Bay;Sailing Rock/пляж",
+              "11:45 · Снорклинг Ba Ngu / Koh9 / Coral Bay",
+              "13:00 · Буфет;Miang/Koh4,Princess Bay/Honeymoon Bay",
+              "14:30 · Снорклинг Payu/Koh7",
+              "16:45–17:00 · Пирс,перекус/фрукты/напитки,трансфер;фото у Сарасин"
+            ],
+            "includes": [
+              "Язык гида уточняется.",
+              "Входные сборы национального парка",
+              "Трансфер туда-обратно с кондиционером",
+              "Маска,трубка,жилет",
+              "Ласты с возвратным залогом600THB",
+              "Завтрак,страховка,буфет-обед",
+              "Перекус на пирсе",
+              "Фрукты,напитки,вода"
+            ],
+            "extras": [
+              "Ласты: возвратный залог600THB за пару по RU"
+            ],
+            "conditions": [
+              "Беременным не рекомендовано",
+              "Программа может меняться из-за погоды и непредвиденных обстоятельств",
+              "Не брать ценности"
+            ],
+            "earliestDate": "2026-10-19",
+            "priceOptions": [
+              {
+                "key": "opt_f5e31bee5e0e7e5a",
+                "label": "Стандартный выезд",
+                "serviceDateFrom": "2026-10-19",
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования.",
+                  "Цена для выездов с 19.10.2026; не действует на более ранние поездки.",
+                  "Стандартный выезд: ежедневно. Минимум 25 пассажиров, иначе перенос."
+                ],
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_8b58f2a25672504db4722f01_0",
+                "optionKey": "opt_f5e31bee5e0e7e5a",
+                "amountMinor": 260000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-19",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Цена для выездов с 19.10.2026; не действует на более ранние поездки. Стандартный выезд: ежедневно. Минимум 25 пассажиров, иначе перенос.",
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_8b58f2a25672504db4722f01_1",
+                "optionKey": "opt_f5e31bee5e0e7e5a",
+                "amountMinor": 220000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-19",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Цена для выездов с 19.10.2026; не действует на более ранние поездки. Стандартный выезд: ежедневно. Минимум 25 пассажиров, иначе перенос. Возрастные условия детского тарифа подтверждаются до бронирования.",
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "v_8fb9e17ef62d5ce3b8afa9a6",
+            "runningDays": [
+              1,
+              3,
+              5
+            ],
+            "image": null,
+            "imageAlt": "",
+            "visible": true,
+            "revisionId": "rev_5ed0f0a36c703629e5f960c423f4",
+            "name": "Ранний выезд",
+            "description": "",
+            "duration": "1 день",
+            "days": 1,
+            "transport": "Скоростная лодка",
+            "format": "По запросу",
+            "status": "on_request",
+            "stops": [],
+            "itinerary": [
+              "Очень ранний выезд из отелей и отправление на пирс Сарасин",
+              "Возможность наблюдать рассвет и отправление на архипелаг Симиланы к острову номер 8",
+              "Время на острове",
+              "отправление на снорклинг к острову номер 9",
+              "Отдых на острове номер 4",
+              "Обед на острове",
+              "Отправление на снорклинг у острова номер 6",
+              "отправление на Пхукет"
+            ],
+            "includes": [
+              "Трансфер",
+              "Сборы национального парка",
+              "Англоязычный гид и команда",
+              "Страхование",
+              "Маска, трубка и спасательный жилет",
+              "Еда и напитки"
+            ],
+            "extras": [
+              "Аренда ласт: 200 ฿",
+              "Аренда полотенца: 200 ฿"
+            ],
+            "conditions": [
+              "Организатор объявил старт 19 октября 2026 года. Конкретную дату выезда нужно подтвердить.",
+              "Группа от 25 участников; при недоборе поездку переносят.",
+              "Детский тариф применяется к возрасту 4-10 лет."
+            ],
+            "earliestDate": "2026-10-19",
+            "priceOptions": [
+              {
+                "key": "opt_ea770da5f538ef63",
+                "label": "Ранний выезд",
+                "serviceDateFrom": "2026-10-19",
+                "serviceDateUntil": null,
+                "conditions": [
+                  "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования.",
+                  "Цена для выездов с 19.10.2026; не действует на более ранние поездки.",
+                  "Ранний выезд: пн/ср/пт. Минимум 25 пассажиров, иначе перенос."
+                ],
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              }
+            ],
+            "rates": [
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_8fb9e17ef62d5ce3b8afa9a6_0",
+                "optionKey": "opt_ea770da5f538ef63",
+                "amountMinor": 270000,
+                "currency": "THB",
+                "unit": "за взрослого",
+                "audience": "adult",
+                "validFrom": "2026-10-19",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Цена для выездов с 19.10.2026; не действует на более ранние поездки. Ранний выезд: пн/ср/пт. Минимум 25 пассажиров, иначе перенос.",
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              },
+              {
+                "id": "rel_edit_2d61f89e3080c4116cdeed73__rel_96efd400f0e7671bec07c354_v_8fb9e17ef62d5ce3b8afa9a6_1",
+                "optionKey": "opt_ea770da5f538ef63",
+                "amountMinor": 230000,
+                "currency": "THB",
+                "unit": "за ребёнка",
+                "audience": "child",
+                "validFrom": "2026-10-19",
+                "validUntil": null,
+                "conditions": "Наличие и итоговая стоимость для даты, возраста гостей и района трансфера подтверждаются до бронирования. Цена для выездов с 19.10.2026; не действует на более ранние поездки. Ранний выезд: пн/ср/пт. Минимум 25 пассажиров, иначе перенос. Возрастные условия детского тарифа подтверждаются до бронирования.",
+                "supplements": [
+                  "В датированном источнике аренда ласт и полотенца по 200 ฿; условия подтвердим при бронировании."
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
