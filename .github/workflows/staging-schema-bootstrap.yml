@@ -89,6 +89,15 @@ jobs:
           npx --yes wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "SELECT name FROM d1_migrations ORDER BY id;" --config wrangler.staging.toml > staging-migrations-check.json
           cat staging-fk-check.json staging-empty-data-check.json staging-migrations-check.json
 
+      - name: Verify all 33 staging table column layouts
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: c47b2c737ab2ca45748596a27d09cc71
+        run: |
+          set -euo pipefail
+          npx --yes wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "SELECT m.name AS table_name, (SELECT group_concat(column_name, '|') FROM (SELECT name AS column_name FROM pragma_table_info(m.name) ORDER BY cid)) AS columns FROM sqlite_master AS m WHERE m.type='table' AND m.name NOT IN ('_cf_KV','d1_migrations') AND m.name NOT LIKE 'sqlite_%' ORDER BY m.name;" --config wrangler.staging.toml > staging-column-check.json
+          node cloudflare/verify-staging-schema.mjs staging-column-check.json
+
       - name: Upload staging schema verification
         if: always()
         uses: actions/upload-artifact@v4
