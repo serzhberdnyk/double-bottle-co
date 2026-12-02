@@ -109,5 +109,6 @@ jobs:
             staging-fk-check.json
             staging-migrations-check.json
             staging-empty-data-check.json
+            staging-column-check.json
           if-no-files-found: warn
           retention-days: 7
