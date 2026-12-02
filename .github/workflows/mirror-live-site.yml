@@ -1,0 +1,47 @@
+name: Mirror current public Double Bottle site
+
+on:
+  push:
+    branches:
+      - cloudflare-rebuild-2026-12-02
+    paths:
+      - .github/workflows/mirror-live-site.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch current public website
+        run: |
+          set -euo pipefail
+          mkdir -p public-mirror
+          wget \
+            --mirror \
+            --page-requisites \
+            --convert-links \
+            --adjust-extension \
+            --no-parent \
+            --domains=doublebottle.co,www.doublebottle.co \
+            --execute robots=on \
+            --timeout=30 \
+            --tries=3 \
+            --directory-prefix=public-mirror \
+            https://doublebottle.co/
+          test -n "$(find public-mirror -type f | head -n 1)"
+          echo "Downloaded files: $(find public-mirror -type f | wc -l)"
+          echo "Total bytes: $(du -sb public-mirror | cut -f1)"
+      - name: Package mirror
+        run: |
+          set -euo pipefail
+          tar -czf double-bottle-live-public-mirror.tar.gz public-mirror
+          sha256sum double-bottle-live-public-mirror.tar.gz
+      - name: Upload mirror artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: double-bottle-live-public-mirror
+          path: double-bottle-live-public-mirror.tar.gz
+          retention-days: 30
