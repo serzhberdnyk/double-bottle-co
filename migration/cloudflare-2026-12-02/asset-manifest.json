@@ -1,0 +1,178 @@
+{
+  "capturedAt": "2026-12-02",
+  "rule": "Keep local copies of all needed public assets before domain cutover. Catalog-media endpoints are current origin assets; do not depend on old origin after migration.",
+  "assets": [
+    {
+      "path": "/api/catalog-media/07d5a438c77540a6c24f72accd727de064ef86a6c9b983e69e32ef3b6b82a58b",
+      "source": "https://doublebottle.co/api/catalog-media/07d5a438c77540a6c24f72accd727de064ef86a6c9b983e69e32ef3b6b82a58b"
+    },
+    {
+      "path": "/api/catalog-media/151f6324fed171017eae3205e252af4dd99147e5cbd8459a8ed3e75ccd665c47",
+      "source": "https://doublebottle.co/api/catalog-media/151f6324fed171017eae3205e252af4dd99147e5cbd8459a8ed3e75ccd665c47"
+    },
+    {
+      "path": "/api/catalog-media/1df674961f0e09ba793eb678a05bce48edc195bd72f521d9b884d6d8f17aaef5",
+      "source": "https://doublebottle.co/api/catalog-media/1df674961f0e09ba793eb678a05bce48edc195bd72f521d9b884d6d8f17aaef5"
+    },
+    {
+      "path": "/api/catalog-media/1fd8111da97f9d3806ce44801076fa89c7feeb003e9c2d4bfcaa8c262f478ece",
+      "source": "https://doublebottle.co/api/catalog-media/1fd8111da97f9d3806ce44801076fa89c7feeb003e9c2d4bfcaa8c262f478ece"
+    },
+    {
+      "path": "/api/catalog-media/4604c130af1385811243c3e1ca2c61ff42bc3dd105d8a9455f5a1a6c48542a63",
+      "source": "https://doublebottle.co/api/catalog-media/4604c130af1385811243c3e1ca2c61ff42bc3dd105d8a9455f5a1a6c48542a63"
+    },
+    {
+      "path": "/api/catalog-media/48687c1836fe7889ab51e8b6c55e2516bc5b00a363c713ccba3549cc29ede9c2",
+      "source": "https://doublebottle.co/api/catalog-media/48687c1836fe7889ab51e8b6c55e2516bc5b00a363c713ccba3549cc29ede9c2"
+    },
+    {
+      "path": "/api/catalog-media/5de877385e21625325bda8e7acdb76bb535e6376359a290caab35497c8723208",
+      "source": "https://doublebottle.co/api/catalog-media/5de877385e21625325bda8e7acdb76bb535e6376359a290caab35497c8723208"
+    },
+    {
+      "path": "/api/catalog-media/62f71629a2452f8fd32fb2414c42e4c08c695d065e8fa403c5df11c2a5ac33a0",
+      "source": "https://doublebottle.co/api/catalog-media/62f71629a2452f8fd32fb2414c42e4c08c695d065e8fa403c5df11c2a5ac33a0"
+    },
+    {
+      "path": "/api/catalog-media/74c1becf88377ef1c7f940293542644a8397ff1530db56e0ac9d8cb599ef6006",
+      "source": "https://doublebottle.co/api/catalog-media/74c1becf88377ef1c7f940293542644a8397ff1530db56e0ac9d8cb599ef6006"
+    },
+    {
+      "path": "/api/catalog-media/74daa63f31b38f5bfe4668abab4f9f1b1891eb79ee644a24928ac030894979ad",
+      "source": "https://doublebottle.co/api/catalog-media/74daa63f31b38f5bfe4668abab4f9f1b1891eb79ee644a24928ac030894979ad"
+    },
+    {
+      "path": "/api/catalog-media/76605d971fdc9498e8b9913e78643769947ac0f9889368b2a335e510f90d5646",
+      "source": "https://doublebottle.co/api/catalog-media/76605d971fdc9498e8b9913e78643769947ac0f9889368b2a335e510f90d5646"
+    },
+    {
+      "path": "/api/catalog-media/7d92eb9197b730f4c6e82587d33e298aa4ea114e57bec1c9b63a17ca95aba8dc",
+      "source": "https://doublebottle.co/api/catalog-media/7d92eb9197b730f4c6e82587d33e298aa4ea114e57bec1c9b63a17ca95aba8dc"
+    },
+    {
+      "path": "/api/catalog-media/85e718ebb3d788a73b227119b0f2d5b15dad017dbd9d0b81feba50d90668366c",
+      "source": "https://doublebottle.co/api/catalog-media/85e718ebb3d788a73b227119b0f2d5b15dad017dbd9d0b81feba50d90668366c"
+    },
+    {
+      "path": "/api/catalog-media/9ffbfdf0a42dd39ef34c1990d1f8636f33156ea19abb20a52fa86fdd8b7aec7e",
+      "source": "https://doublebottle.co/api/catalog-media/9ffbfdf0a42dd39ef34c1990d1f8636f33156ea19abb20a52fa86fdd8b7aec7e"
+    },
+    {
+      "path": "/api/catalog-media/a025688be3f659eab2a4f2b99fb1796c6baf04e79db939068f558e8ec0d1f25f",
+      "source": "https://doublebottle.co/api/catalog-media/a025688be3f659eab2a4f2b99fb1796c6baf04e79db939068f558e8ec0d1f25f"
+    },
+    {
+      "path": "/api/catalog-media/ab3e6e4b2ba1b4a025880fa0d4bb28937a54c57f19514af13f277e97cf2f3e4c",
+      "source": "https://doublebottle.co/api/catalog-media/ab3e6e4b2ba1b4a025880fa0d4bb28937a54c57f19514af13f277e97cf2f3e4c"
+    },
+    {
+      "path": "/api/catalog-media/aedf9a1fed9c05695d739d1bb88d905a7acc73af5c009f9f8e7f1ebcfb51c11d",
+      "source": "https://doublebottle.co/api/catalog-media/aedf9a1fed9c05695d739d1bb88d905a7acc73af5c009f9f8e7f1ebcfb51c11d"
+    },
+    {
+      "path": "/api/catalog-media/b89e7383ab1e9707f04d6b0d2adb0bc8e52d445dc936bbd902d09ca810c702f0",
+      "source": "https://doublebottle.co/api/catalog-media/b89e7383ab1e9707f04d6b0d2adb0bc8e52d445dc936bbd902d09ca810c702f0"
+    },
+    {
+      "path": "/api/catalog-media/ec82e1a4f0ae3246b1645fedc226f426f7a4471c3482884133e7a724d4185d2d",
+      "source": "https://doublebottle.co/api/catalog-media/ec82e1a4f0ae3246b1645fedc226f426f7a4471c3482884133e7a724d4185d2d"
+    },
+    {
+      "path": "/api/catalog-media/f95ca1e58ee0ac1aba59a24eaabdc4eaf24701be69157169af7d106362f7bdbd",
+      "source": "https://doublebottle.co/api/catalog-media/f95ca1e58ee0ac1aba59a24eaabdc4eaf24701be69157169af7d106362f7bdbd"
+    },
+    {
+      "path": "/brand/berdnik-signature-en-compact-dark-v3.svg",
+      "source": "https://doublebottle.co/brand/berdnik-signature-en-compact-dark-v3.svg"
+    },
+    {
+      "path": "/brand/berdnik-signature-ru-compact-dark-v3.svg",
+      "source": "https://doublebottle.co/brand/berdnik-signature-ru-compact-dark-v3.svg"
+    },
+    {
+      "path": "/brand/double-bottle-mark-v1.png",
+      "source": "https://doublebottle.co/brand/double-bottle-mark-v1.png"
+    },
+    {
+      "path": "/brand/favicon-v1.ico",
+      "source": "https://doublebottle.co/brand/favicon-v1.ico"
+    },
+    {
+      "path": "/media/atime-4pearl.jpg",
+      "source": "https://doublebottle.co/media/atime-4pearl.jpg"
+    },
+    {
+      "path": "/media/atime-4pearl1.jpg",
+      "source": "https://doublebottle.co/media/atime-4pearl1.jpg"
+    },
+    {
+      "path": "/media/atime-cheo1d.jpg",
+      "source": "https://doublebottle.co/media/atime-cheo1d.jpg"
+    },
+    {
+      "path": "/media/atime-cheo1d1.jpg",
+      "source": "https://doublebottle.co/media/atime-cheo1d1.jpg"
+    },
+    {
+      "path": "/media/partners/braun-rent-a-car.png",
+      "source": "https://doublebottle.co/media/partners/braun-rent-a-car.png"
+    },
+    {
+      "path": "/media/phang-nga.webp",
+      "source": "https://doublebottle.co/media/phang-nga.webp"
+    },
+    {
+      "path": "/media/phi-phi.webp",
+      "source": "https://doublebottle.co/media/phi-phi.webp"
+    },
+    {
+      "path": "/media/racha.webp",
+      "source": "https://doublebottle.co/media/racha.webp"
+    },
+    {
+      "path": "/media/reference/airport-plane-cutout.png",
+      "source": "https://doublebottle.co/media/reference/airport-plane-cutout.png"
+    },
+    {
+      "path": "/media/reference/andaman-clean-plate.webp",
+      "source": "https://doublebottle.co/media/reference/andaman-clean-plate.webp"
+    },
+    {
+      "path": "/media/reference/andaman-user-map.png",
+      "source": "https://doublebottle.co/media/reference/andaman-user-map.png"
+    },
+    {
+      "path": "/media/reference/big-buddha-cutout.png",
+      "source": "https://doublebottle.co/media/reference/big-buddha-cutout.png"
+    },
+    {
+      "path": "/media/reference/cheow-lan-minibus-small.png",
+      "source": "https://doublebottle.co/media/reference/cheow-lan-minibus-small.png"
+    },
+    {
+      "path": "/media/reference/cheow-lan-user-map.png",
+      "source": "https://doublebottle.co/media/reference/cheow-lan-user-map.png"
+    },
+    {
+      "path": "/media/reference/diving-user-boat.webp",
+      "source": "https://doublebottle.co/media/reference/diving-user-boat.webp"
+    },
+    {
+      "path": "/media/reference/doublebottle-map-bottle.webp",
+      "source": "https://doublebottle.co/media/reference/doublebottle-map-bottle.webp"
+    },
+    {
+      "path": "/media/reference/doublebottle-mobile-bottle.webp",
+      "source": "https://doublebottle.co/media/reference/doublebottle-mobile-bottle.webp"
+    },
+    {
+      "path": "/media/reference/tat-badge-user-reference.png",
+      "source": "https://doublebottle.co/media/reference/tat-badge-user-reference.png"
+    },
+    {
+      "path": "/media/reference/yona-user-icon.webp",
+      "source": "https://doublebottle.co/media/reference/yona-user-icon.webp"
+    }
+  ]
+}
