@@ -89,6 +89,64 @@ jobs:
             cat "staging-$table.json"
           done
 
+      - name: Configure isolated GitHub preview Worker
+        if: success()
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFileSync, writeFileSync } from "node:fs";
+          const path = "dist/server/wrangler.json";
+          const config = JSON.parse(readFileSync(path, "utf8"));
+          const stagingDatabaseId = "413cee78-2b36-4c9d-a39d-009c22ef5ba8";
+          const productionDatabaseId = "0608e9cc-0a0e-4e19-9ea1-3d257f5cc272";
+          const workerName = "double-bottle-gh-preview-20261202";
+          if (config.name !== "double-bottle") throw new Error("Unexpected source Worker name: " + config.name);
+          if (!Array.isArray(config.d1_databases) || config.d1_databases.length !== 1 || config.d1_databases[0].binding !== "DB") {
+            throw new Error("Expected exactly one DB binding in the generated Worker config");
+          }
+          if (config.d1_databases[0].database_id !== "00000000-0000-4000-8000-000000000000") {
+            throw new Error("Refusing to replace an unexpected D1 database binding");
+          }
+          config.name = workerName;
+          config.topLevelName = workerName;
+          config.workers_dev = true;
+          config.d1_databases = [{ ...config.d1_databases[0], database_name: "double-bottle-staging", database_id: stagingDatabaseId }];
+          if (config.d1_databases.some((binding) => binding.database_id === productionDatabaseId)) {
+            throw new Error("Production D1 binding detected; refusing preview deploy");
+          }
+          config.vars = { ...(config.vars || {}), SITE_ORIGIN: "https://double-bottle-gh-preview-20261202.bottleman59.workers.dev", PUBLIC_INDEXING: "false" };
+          writeFileSync(path, JSON.stringify(config, null, 2) + "\\n");
+          console.log("Preview Worker:", workerName);
+          console.log("Database binding: DB -> double-bottle-staging (staging only)");
+          console.log("Public indexing: disabled");
+          NODE
+
+      - name: Deploy GitHub candidate to isolated Cloudflare preview
+        if: success()
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: c47b2c737ab2ca45748596a27d09cc71
+        run: pnpm exec wrangler deploy --config dist/server/wrangler.json
+
+      - name: Smoke test isolated preview
+        if: success()
+        run: |
+          set -euo pipefail
+          URL="https://double-bottle-gh-preview-20261202.bottleman59.workers.dev"
+          status="000"
+          for attempt in {1..10}; do
+            status="$(curl -sS -L --max-time 25 -o /tmp/double-bottle-preview.html -w '%{http_code}' "$URL/")" || status="000"
+            if [ "$status" = "200" ] && grep -qi '<html' /tmp/double-bottle-preview.html; then
+              echo "Preview HTTP status: $status"
+              echo "HTML response received"
+              exit 0
+            fi
+            echo "Preview not ready yet (attempt $attempt, HTTP $status)"
+            sleep 3
+          done
+          echo "Preview smoke test failed (HTTP $status)" >&2
+          head -c 1500 /tmp/double-bottle-preview.html 2>/dev/null || true
+          exit 1
+
       - name: Upload build and audit output
         if: always() && (hashFiles('dist/**') != '' || hashFiles('production-*.json', 'staging-*.json') != '')
         uses: actions/upload-artifact@v4
