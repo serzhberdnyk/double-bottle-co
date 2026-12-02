@@ -33,7 +33,7 @@ jobs:
           echo "499d4e0278094f023c385936df3c4850527c6f1472487f076d14333255d22abd  /tmp/v144-schema.sql.gz" | sha256sum --check
           gzip --decompress --stdout /tmp/v144-schema.sql.gz > cloudflare/staging-migrations-v144/0000_v144_full_schema.sql
           test -s cloudflare/staging-migrations-v144/0000_v144_full_schema.sql
-          grep -q "CREATE TABLE `catalog_products`" cloudflare/staging-migrations-v144/0000_v144_full_schema.sql
+          grep -Fq 'CREATE TABLE `catalog_products`' cloudflare/staging-migrations-v144/0000_v144_full_schema.sql
           grep -q "CREATE TRIGGER" cloudflare/staging-migrations-v144/0000_v144_full_schema.sql
 
       - name: Create explicit staging-only Wrangler config
@@ -55,7 +55,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: c47b2c737ab2ca45748596a27d09cc71
         run: |
           set -euo pipefail
-          pnpm dlx wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "SELECT COUNT(*) AS app_tables FROM sqlite_master WHERE type='table' AND name NOT IN ('_cf_KV','d1_migrations') AND name NOT LIKE 'sqlite_%';" --config wrangler.staging.toml > staging-preflight.json
+          npx --yes wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "SELECT COUNT(*) AS app_tables FROM sqlite_master WHERE type='table' AND name NOT IN ('_cf_KV','d1_migrations') AND name NOT LIKE 'sqlite_%';" --config wrangler.staging.toml > staging-preflight.json
           node --input-type=module -e 'import fs from "node:fs"; const x=JSON.parse(fs.readFileSync("staging-preflight.json","utf8")); const n=Number(x?.[0]?.results?.[0]?.app_tables); if(!Number.isFinite(n)||n!==0) throw new Error("Staging D1 is not empty; refusing schema bootstrap. app_tables="+n); console.log("Staging application tables before bootstrap:",n);'
 
       - name: Apply original v144 migrations to staging only
@@ -63,7 +63,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: c47b2c737ab2ca45748596a27d09cc71
         run: |
-          pnpm dlx wrangler@4.92.0 d1 migrations apply double-bottle-staging --remote --config wrangler.staging.toml
+          npx --yes wrangler@4.92.0 d1 migrations apply double-bottle-staging --remote --config wrangler.staging.toml
 
       - name: Verify staging schema and empty data state
         env:
@@ -71,11 +71,11 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: c47b2c737ab2ca45748596a27d09cc71
         run: |
           set -euo pipefail
-          pnpm dlx wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "SELECT SUM(CASE WHEN type='table' AND name NOT IN ('_cf_KV','d1_migrations') AND name NOT LIKE 'sqlite_%' THEN 1 ELSE 0 END) AS app_tables, SUM(CASE WHEN type='trigger' THEN 1 ELSE 0 END) AS triggers FROM sqlite_master;" --config wrangler.staging.toml > staging-schema-check.json
+          npx --yes wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "SELECT SUM(CASE WHEN type='table' AND name NOT IN ('_cf_KV','d1_migrations') AND name NOT LIKE 'sqlite_%' THEN 1 ELSE 0 END) AS app_tables, SUM(CASE WHEN type='trigger' THEN 1 ELSE 0 END) AS triggers FROM sqlite_master;" --config wrangler.staging.toml > staging-schema-check.json
           node --input-type=module -e 'import fs from "node:fs"; const x=JSON.parse(fs.readFileSync("staging-schema-check.json","utf8")); const r=x?.[0]?.results?.[0]||{}; const tables=Number(r.app_tables), triggers=Number(r.triggers); console.log({app_tables:tables,triggers}); if(tables!==33) throw new Error("Expected 33 application tables, got "+tables); if(triggers<96) throw new Error("Expected at least 96 triggers, got "+triggers);'
-          pnpm dlx wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "PRAGMA foreign_key_check;" --config wrangler.staging.toml > staging-fk-check.json
-          pnpm dlx wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "PRAGMA integrity_check;" --config wrangler.staging.toml > staging-integrity-check.json
-          pnpm dlx wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "SELECT (SELECT COUNT(*) FROM catalog_products) AS products, (SELECT COUNT(*) FROM catalog_public_rates) AS rates, (SELECT COUNT(*) FROM catalog_release_products) AS release_products, (SELECT COUNT(*) FROM catalog_release_variants) AS release_variants, (SELECT COUNT(*) FROM catalog_media_uploads) AS media_uploads;" --config wrangler.staging.toml > staging-empty-data-check.json
+          npx --yes wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "PRAGMA foreign_key_check;" --config wrangler.staging.toml > staging-fk-check.json
+          npx --yes wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "PRAGMA integrity_check;" --config wrangler.staging.toml > staging-integrity-check.json
+          npx --yes wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "SELECT (SELECT COUNT(*) FROM catalog_products) AS products, (SELECT COUNT(*) FROM catalog_public_rates) AS rates, (SELECT COUNT(*) FROM catalog_release_products) AS release_products, (SELECT COUNT(*) FROM catalog_release_variants) AS release_variants, (SELECT COUNT(*) FROM catalog_media_uploads) AS media_uploads;" --config wrangler.staging.toml > staging-empty-data-check.json
           cat staging-fk-check.json staging-integrity-check.json staging-empty-data-check.json
 
       - name: Upload staging schema verification
