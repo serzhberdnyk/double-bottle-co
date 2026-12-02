@@ -56,14 +56,23 @@ jobs:
         run: |
           set -euo pipefail
           npx --yes wrangler@4.92.0 d1 execute double-bottle-staging --remote --json --command "SELECT COUNT(*) AS app_tables FROM sqlite_master WHERE type='table' AND name NOT IN ('_cf_KV','d1_migrations') AND name NOT LIKE 'sqlite_%';" --config wrangler.staging.toml > staging-preflight.json
-          node --input-type=module -e 'import fs from "node:fs"; const x=JSON.parse(fs.readFileSync("staging-preflight.json","utf8")); const n=Number(x?.[0]?.results?.[0]?.app_tables); if(!Number.isFinite(n)||n!==0) throw new Error("Staging D1 is not empty; refusing schema bootstrap. app_tables="+n); console.log("Staging application tables before bootstrap:",n);'
+          node --input-type=module -e 'import fs from "node:fs"; const x=JSON.parse(fs.readFileSync("staging-preflight.json","utf8")); const n=Number(x?.[0]?.results?.[0]?.app_tables); if(!Number.isFinite(n)||(n!==0&&n!==33)) throw new Error("Unexpected staging schema state; refusing bootstrap. app_tables="+n); console.log("Staging application tables before bootstrap:",n);'
 
       - name: Apply original v144 migrations to staging only
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: c47b2c737ab2ca45748596a27d09cc71
         run: |
-          npx --yes wrangler@4.92.0 d1 migrations apply double-bottle-staging --remote --config wrangler.staging.toml
+          set -euo pipefail
+          APP_TABLES=$(node --input-type=module -e 'import fs from "node:fs"; const x=JSON.parse(fs.readFileSync("staging-preflight.json","utf8")); process.stdout.write(String(x?.[0]?.results?.[0]?.app_tables));')
+          if [ "$APP_TABLES" = "0" ]; then
+            npx --yes wrangler@4.92.0 d1 migrations apply double-bottle-staging --remote --config wrangler.staging.toml
+          elif [ "$APP_TABLES" = "33" ]; then
+            echo "The v144 baseline is already present. Skipping reapplication."
+          else
+            echo "Unexpected application table count: $APP_TABLES" >&2
+            exit 1
+          fi
 
       - name: Verify staging schema and empty data state
         env:
@@ -87,7 +96,7 @@ jobs:
             staging-preflight.json
             staging-schema-check.json
             staging-fk-check.json
-            staging-integrity-check.json
+            staging-migrations-check.json
             staging-empty-data-check.json
           if-no-files-found: warn
           retention-days: 7
