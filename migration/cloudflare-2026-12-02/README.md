@@ -3,32 +3,46 @@
 Captured: 2026-12-02
 Branch: `cloudflare-rebuild-2026-12-02`
 Origin: https://doublebottle.co
-Active public catalog: `rel_edit_2d61f89e3080c4116cdeed73`
-Generation: 138
-Published products in API: 12
-Product detail DTOs captured: 12
-Destinations: 8
+Active catalog release: `rel_edit_2d61f89e3080c4116cdeed73`
+Catalog generation: 138
+Catalog change version: 19912
 
-## Verified sources
+## Current state
 
-- Current public catalog API: `/api/catalog?limit=48`
-- Current public product detail API: `/api/products/{slug}`
-- Public routes inspected: RU, EN, catalogue pages 1–3, guide, destinations, about, Cheow Lan map, and representative product pages.
-- The live admin page was inspected read-only. No admin changes were made.
-- Public product DTOs are captured in `public-catalog-v138.json`. This contains catalogue data, current public prices, variant metadata, itinerary, inclusions, extras, conditions and destination data where exposed publicly.
-- Public assets identified are listed in `asset-manifest.json`.
+- A separate Cloudflare D1 database named `double-bottle-staging` exists: `413cee78-2b36-4c9d-a39d-009c22ef5ba8`.
+- The staging schema bootstrap completed successfully in GitHub Actions run [46851955396](https://github.com/serzhberdnyk/double-bottle-co/actions/runs/46851955396).
+- The staging database has 33 application tables and 101 triggers. Its foreign-key check is clean.
+- The baseline migration recorded in `d1_migrations` is `0000_v144_full_schema.sql`.
+- Key catalog tables in staging are still empty. No live catalog rows or uploaded media have been imported.
+- A separate read-only audit completed successfully in [run 46859406230](https://github.com/serzhberdnyk/double-bottle-co/actions/runs/46859406230). It built the Worker and queried the two D1 databases without writing data or deploying a Worker.
+- The Cloudflare database named `double-bottle-db` contains only the platform table `_cf_KV`; it does not contain the live Double Bottle catalog. The current source catalog is exposed through the connected Sites/catalog service, not this Cloudflare D1 database.
 
-## Source-code status
+## Verified current catalog source
 
-The connected source repositories do not contain the latest registered Sites v144 source archive. The public source repository currently starts from the sanitized v0.8.4 / Sites108 public source, while the private repository contains an older Elysiam v24 snapshot. Neither is a verified match for the current live v144 site. The current v144 archive is recorded in the project version registry but is not available in the current library files.
+The live catalog connector reports:
+- 33 application tables and 96 change-monitoring triggers
+- generation 138 and change version 19912
+- 53 uploaded media rows
+- 27,326 public rate rows
+- 6,742 published release-product rows
+- 10,060 release-variant rows
 
-Do not deploy either older snapshot as if it were v144. Use the public capture as the current content source and the older code only as a reference for the existing D1/Cloudflare architecture.
+The public read-only API capture in `public-catalog-v138.json` contains 12 product DTOs. It is useful as a public-content snapshot, but it is not a complete database backup.
 
-## Safety and cutover
+The current full backup manifest is paginated and reports `complete: false` until every table segment and every hashed part has been retrieved and verified against the same change version. It must not be treated as a finished backup or imported partially.
 
-- This branch is isolated from `main`; no production branch was changed.
-- No Cloudflare resources have been created yet.
-- No live database was written or changed.
-- No DNS/nameserver/domain settings were changed.
-- Keep `doublebottle.co` on the current origin until the Cloudflare preview passes visual, route, mobile, catalogue, language, form and database checks.
-- Domain registration can remain at Dynadot. The final DNS move is a separate approved step.
+## Application source status
+
+The registered Sites v144 source archive is `Double-Bottle-source-v144-e72faa21-2026-11-03.zip`, recorded in the project version register, but it is not present in the currently accessible Library folder or mounted files.
+
+The public GitHub source is a sanitized Sites108 snapshot. The connected private repository is an older sanitized Sites24 snapshot. Neither is a verified copy of the live Sites144 application source. The v144 schema baseline used for the empty staging database is not a substitute for the full v144 application source archive.
+
+Do not deploy either older application snapshot as the current live site.
+
+## Safe cutover boundary
+
+- Keep `doublebottle.co` on its current origin.
+- Do not point the current application at the empty Cloudflare D1 database.
+- Do not deploy the stale sanitized application snapshot as v144.
+- Complete the full source backup, verify the staging column/constraint mapping, import and reconcile data, and test the preview before planning DNS changes.
+- Dynadot registration, DNS and nameservers remain untouched. Any final domain cutover requires separate approval.
