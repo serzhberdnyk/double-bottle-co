@@ -1,4 +1,4 @@
-name: Validate Double Bottle Cloudflare build
+name: Validate Double Bottle Cloudflare build and audit D1
 
 on:
   push:
@@ -36,13 +36,67 @@ jobs:
 
       - name: Verify Worker configuration
         run: |
-          node --input-type=module -e 'import fs from "node:fs"; const c=JSON.parse(fs.readFileSync("dist/server/wrangler.json","utf8")); if(c.name!=="double-bottle") throw new Error("Unexpected Worker name: "+c.name); if(!fs.existsSync("dist/client")) throw new Error("Client assets directory missing"); const d1=c.d1_databases||[]; const placeholder=d1.some(x=>x.database_id==="00000000-0000-4000-8000-000000000000"); console.log("Worker name:",c.name); console.log("Client assets:",fs.readdirSync("dist/client").length); console.log("D1 placeholder:",placeholder ? "present; must be replaced before deployment" : "not present");'
+          node --input-type=module -e 'import fs from "node:fs"; const c=JSON.parse(fs.readFileSync("dist/server/wrangler.json","utf8")); if(c.name!=="double-bottle") throw new Error("Unexpected Worker name: "+c.name); if(!fs.existsSync("dist/client")) throw new Error("Client assets directory missing"); const d1=c.d1_databases||[]; const placeholder=d1.some(x=>x.database_id==="00000000-0000-4000-8000-000000000000"); console.log("Worker name:",c.name); console.log("Client assets:",fs.readdirSync("dist/client").length); console.log("D1 placeholder:",placeholder ? "present; staging ID not configured yet" : "not present");'
 
-      - name: Upload build output for inspection
-        if: always() && hashFiles('dist/**') != ''
+      - name: Create explicit D1 audit config
+        run: |
+          cat > wrangler.audit.toml <<'EOF'
+          name = "double-bottle-d1-audit"
+          compatibility_date = "2026-12-02"
+
+          [[d1_databases]]
+          binding = "PROD_DB"
+          database_name = "double-bottle-db"
+          database_id = "0608e9cc-0a0e-4e19-9ea1-3d257f5cc272"
+
+          [[d1_databases]]
+          binding = "STAGING_DB"
+          database_name = "double-bottle-staging"
+          database_id = "413cee78-2b36-4c9d-a39d-009c22ef5ba8"
+          EOF
+
+      - name: Audit production D1 without changing it
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: c47b2c737ab2ca45748596a27d09cc71
+        run: |
+          set +e
+          query() {
+            local name="$1"
+            local sql="$2"
+            pnpm exec wrangler d1 execute double-bottle-db --remote --json --command "$sql" --config wrangler.audit.toml > "production-$name.json" 2>&1
+            local result=$?
+            echo "PRODUCTION $name exit=$result"
+            cat "production-$name.json"
+          }
+          query schema "SELECT type, name FROM sqlite_master WHERE type IN ('table','trigger','index') ORDER BY type, name;"
+          for table in catalog_products catalog_public_rates catalog_release_products catalog_release_variants catalog_media_uploads catalog_variant_revisions; do
+            query "$table" "SELECT COUNT(*) AS row_count FROM \"$table\";"
+          done
+          query catalog_state "SELECT * FROM catalog_state;"
+
+      - name: Audit staging D1 without changing it
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: c47b2c737ab2ca45748596a27d09cc71
+        run: |
+          set +e
+          pnpm exec wrangler d1 execute double-bottle-staging --remote --json --command "SELECT type, name FROM sqlite_master WHERE type IN ('table','trigger','index') ORDER BY type, name;" --config wrangler.audit.toml > staging-schema.json 2>&1
+          cat staging-schema.json
+          for table in catalog_products catalog_public_rates catalog_release_products catalog_release_variants catalog_media_uploads catalog_variant_revisions; do
+            pnpm exec wrangler d1 execute double-bottle-staging --remote --json --command "SELECT COUNT(*) AS row_count FROM \"$table\";" --config wrangler.audit.toml > "staging-$table.json" 2>&1
+            echo "STAGING $table"
+            cat "staging-$table.json"
+          done
+
+      - name: Upload build and audit output
+        if: always() && (hashFiles('dist/**') != '' || hashFiles('production-*.json', 'staging-*.json') != '')
         uses: actions/upload-artifact@v4
         with:
-          name: double-bottle-cloudflare-build
-          path: dist/
+          name: double-bottle-cloudflare-build-and-d1-audit
+          path: |
+            dist/
+            production-*.json
+            staging-*.json
           if-no-files-found: warn
           retention-days: 7
