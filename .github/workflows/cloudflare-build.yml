@@ -34,6 +34,10 @@ jobs:
       - name: Build Worker
         run: pnpm run build
 
+      - name: Verify Worker configuration
+        run: |
+          node --input-type=module -e 'import fs from "node:fs"; const c=JSON.parse(fs.readFileSync("dist/server/wrangler.json","utf8")); if(c.name!=="double-bottle") throw new Error("Unexpected Worker name: "+c.name); if(!fs.existsSync("dist/client")) throw new Error("Client assets directory missing"); const d1=c.d1_databases||[]; const placeholder=d1.some(x=>x.database_id==="00000000-0000-4000-8000-000000000000"); console.log("Worker name:",c.name); console.log("Client assets:",fs.readdirSync("dist/client").length); console.log("D1 placeholder:",placeholder ? "present; must be replaced before deployment" : "not present");'
+
       - name: Upload build output for inspection
         if: always() && hashFiles('dist/**') != ''
         uses: actions/upload-artifact@v4
