@@ -17,26 +17,6 @@ jobs:
       - name: Check out migration branch
         uses: actions/checkout@v4
 
-      - name: Mirror current public website
-        run: |
-          set -euo pipefail
-          mkdir -p public-mirror
-          wget --mirror --page-requisites --convert-links --adjust-extension --no-parent \
-            --domains=doublebottle.co,www.doublebottle.co \
-            --execute robots=on --timeout=30 --tries=3 \
-            --directory-prefix=public-mirror https://doublebottle.co/
-          test -n "$(find public-mirror -type f | head -n 1)"
-          echo "Mirrored files: $(find public-mirror -type f | wc -l)"
-          echo "Mirror size: $(du -sh public-mirror | cut -f1)"
-
-      - name: Upload current public website mirror
-        uses: actions/upload-artifact@v4
-        with:
-          name: double-bottle-current-public-site
-          path: public-mirror/
-          if-no-files-found: error
-          retention-days: 30
-
       - name: Set up pnpm
         uses: pnpm/action-setup@v4
         with:
