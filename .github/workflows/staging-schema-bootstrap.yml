@@ -5,7 +5,7 @@ on:
     branches:
       - cloudflare-rebuild-2026-12-02
     paths:
-      - "cloudflare/staging-migrations-v144.tar.gz.b64"
+      - "cloudflare/staging-schema-v144.sql.gz.b64"
       - ".github/workflows/staging-schema-bootstrap.yml"
 
 permissions:
@@ -24,16 +24,17 @@ jobs:
         with:
           node-version: 22.13.0
 
-      - name: Verify and unpack exact v144 migration set
+      - name: Verify and unpack exact v144 schema baseline
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p cloudflare/staging-migrations-v144
-          base64 --decode cloudflare/staging-migrations-v144.tar.gz.b64 > /tmp/v144-migrations.tar.gz
-          echo "8896c2bb38d9c89310d463719af8c826645445ee008e3ce5a4e39a2416224e97  /tmp/v144-migrations.tar.gz" | sha256sum --check
-          tar -tzf /tmp/v144-migrations.tar.gz
-          tar -xzf /tmp/v144-migrations.tar.gz -C cloudflare/staging-migrations-v144 --no-same-owner
-          test "$(find cloudflare/staging-migrations-v144 -maxdepth 1 -type f -name '*.sql' | wc -l)" -eq 18
+          base64 --decode cloudflare/staging-schema-v144.sql.gz.b64 > /tmp/v144-schema.sql.gz
+          echo "499d4e0278094f023c385936df3c4850527c6f1472487f076d14333255d22abd  /tmp/v144-schema.sql.gz" | sha256sum --check
+          gzip --decompress --stdout /tmp/v144-schema.sql.gz > cloudflare/staging-migrations-v144/0000_v144_full_schema.sql
+          test -s cloudflare/staging-migrations-v144/0000_v144_full_schema.sql
+          grep -q "CREATE TABLE `catalog_products`" cloudflare/staging-migrations-v144/0000_v144_full_schema.sql
+          grep -q "CREATE TRIGGER" cloudflare/staging-migrations-v144/0000_v144_full_schema.sql
 
       - name: Create explicit staging-only Wrangler config
         run: |
