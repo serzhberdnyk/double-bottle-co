@@ -5,42 +5,54 @@ Migration branch: `cloudflare-rebuild-2026-12-02`
 
 ## Available application source
 
-The GitHub repository base is the sanitized public Double Bottle v0.8.4 source, corresponding to ChatGPT Sites 108. This is 36 Sites releases behind the registered live version 144. It is a reference snapshot, not an exact reconstruction of the current production source.
+The public GitHub repository is based on sanitized Double Bottle v0.8.4 / Sites108. The private repository `serzhberdnyk/double-bottle` contains an older sanitized Sites24 snapshot. Neither is a verified match for the currently registered live Sites144 application source.
 
-The project has a working Cloudflare-oriented Vite/Vinext scaffold:
-- `@cloudflare/vite-plugin`
-- Wrangler
-- D1 binding named `DB`
-- optional R2 binding
-- Drizzle migrations and schema
-- public routes for home, catalog, tour details, destinations, about, guide, privacy and credits
-- RU, EN and TH locale routing
+The current v144 source archive is recorded in the project version register as `Double-Bottle-source-v144-e72faa21-2026-11-03.zip`, but it is not present in the accessible Library folder or mounted files for this migration session.
 
-## Schema mismatch
+The public source has a Cloudflare-oriented Vite/Vinext scaffold, a D1 binding named `DB`, Drizzle migrations, and RU/EN/TH routes. Its checked-in `db/schema.ts` does not represent the full current live application schema.
 
-The available Sites108 source declares 29 SQLite/D1 tables in `db/schema.ts` and 14 migrations in `drizzle/meta/_journal.json`.
+## Live source database
 
-The current live catalog status reports 33 application tables. Four current database tables are not declared in the available older source:
-- `catalog_preferences`
-- `catalog_trash`
-- `management_change_clock`
-- `home_content_state`
+The connected Sites/catalog service currently reports:
+- 33 application tables
+- 32 monitored application tables and 96 change-monitoring triggers
+- catalog generation 138
+- change version 19912
+- schema digest `5ad70d876356713fc818840ff6721b0cf326ff92ca31ae98a464f28de2d4b92a`
 
-This is a concrete incompatibility. Do not point the older application at the live production database or assume these four tables are optional. Their semantics, SQL indexes, triggers and relationships must be recovered from the exact Sites144 source or a verified live schema export before writing a D1 migration.
+Its paginated backup manifest is incomplete until every table segment and every hashed backup part is retrieved and revalidated. The largest current table is `catalog_media_uploads` (53 rows, approximately 28.6 million serialized characters). A partial backup is not safe to restore.
 
-## Current content source
+## Cloudflare staging schema
 
-The current public catalogue and all 12 current public product-detail DTOs were captured from the live read-only API in `public-catalog-v138.json`. They share release ID `rel_edit_2d61f89e3080c4116cdeed73` and generation 138. This is public presentation data, not a full production database backup. It does not include private drafts, contacts, enquiries, credentials, hidden source data or administrative state.
+A staging-only baseline was applied to D1 `double-bottle-staging` (`413cee78-2b36-4c9d-a39d-009c22ef5ba8`) in workflow run [46851955396](https://github.com/serzhberdnyk/double-bottle-co/actions/runs/46851955396).
+
+Read-only verification reported:
+- 33 application tables
+- 101 triggers
+- clean `PRAGMA foreign_key_check`
+- migration record `0000_v144_full_schema.sql`
+- zero rows in the checked catalog tables
+
+This confirms that a staging schema baseline is present. It does not by itself verify that the currently available application source code matches v144 or that all source-table columns, indexes, triggers and constraints have been reconciled against a completed full backup manifest.
+
+## Cloudflare production D1 distinction
+
+A read-only audit of Cloudflare D1 `double-bottle-db` (`0608e9cc-0a0e-4e19-9ea1-3d257f5cc272`) returned only the platform table `_cf_KV`. Queries for catalog tables returned “no such table”. This D1 is not the active Sites/catalog source database. No writes were made to it.
 
 ## Safe next sequence
 
-1. Obtain the exact Sites144 source or a verified export of its schema and migrations.
-2. Confirm all 33 live tables, columns, constraints, indexes, triggers and views against the source.
-3. Provision a separate Cloudflare preview project and a separate D1 database. Do not attach the live production database.
-4. Restore the verified 33-table data snapshot into that separate D1 database, with all constraints, indexes and triggers restored and validated.
-5. Build and run functional checks against the preview database.
-6. Only after the preview passes, plan the DNS change. Keep Dynadot registration and the existing domain untouched until explicit approval.
+1. Restore access to the exact Sites144 application source archive.
+2. Retrieve a complete, stable Sites/catalog checkpoint: all 33 table manifests, segments and hashed parts, with unchanged change version.
+3. Verify exact schema compatibility between the checkpoint and the staging baseline, including columns, indexes, foreign keys and triggers.
+4. Restore the verified data into staging only, with special handling and integrity checks for the 53 media-upload rows.
+5. Reconcile row counts, primary keys, hashes, foreign keys and public catalog readbacks.
+6. Build the matching v144 application against staging and run visual, route, mobile, language, form and database checks.
+7. Plan DNS only after preview acceptance and separate approval.
 
-## Current safety state
+## Safety state
 
-No Cloudflare account/project/database/bucket has been created by this migration branch. No production database write occurred. No current site content, admin settings, DNS or nameservers were changed.
+- The staging D1 schema exists; its application data is empty.
+- No catalog data import has been completed.
+- No Cloudflare Worker was deployed.
+- No production D1 or Sites/catalog data was written or changed.
+- No current site content, admin settings, DNS or nameservers were changed.
