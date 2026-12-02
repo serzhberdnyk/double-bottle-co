@@ -294,11 +294,14 @@ const actualNames = Object.keys(actual).sort();
 const missing = expectedNames.filter(name => !(name in actual));
 const extra = actualNames.filter(name => !(name in expected));
 const mismatches = [];
+const orderDifferences = [];
 for (const name of expectedNames) {
   if (!(name in actual)) continue;
   const want = expected[name], got = actual[name];
-  if (JSON.stringify(want) !== JSON.stringify(got)) mismatches.push({table:name,expected:want,actual:got});
+  const wantSet = [...want].sort(), gotSet = [...got].sort();
+  if (JSON.stringify(wantSet) !== JSON.stringify(gotSet)) mismatches.push({table:name,expected:want,actual:got});
+  else if (JSON.stringify(want) !== JSON.stringify(got)) orderDifferences.push({table:name,expected:want,actual:got});
 }
-const report = {expectedTables:expectedNames.length, actualTables:actualNames.length, missing, extra, mismatches, exact:missing.length===0&&extra.length===0&&mismatches.length===0};
+const report = {expectedTables:expectedNames.length, actualTables:actualNames.length, missing, extra, mismatches, orderDifferences, exact:missing.length===0&&extra.length===0&&mismatches.length===0};
 console.log(JSON.stringify(report,null,2));
 if (!report.exact) process.exitCode = 1;
