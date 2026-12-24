@@ -2,6 +2,10 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.10 · December 2026
+
+- Added a Facebook contact button alongside Telegram and WhatsApp on the homepage and throughout the public navigation, with a responsive layout.
+
 ## 1.0.9 · December 2026
 
 - Simplified the departure panel, removed the redundant slogan and aligned geolocation and messaging controls on one responsive row.
