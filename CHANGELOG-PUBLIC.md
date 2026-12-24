@@ -2,6 +2,10 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.2 · December 2026
+
+- Added English and Thai translations for Tarzan Adventure; all three language catalogues now include 60 excursions.
+
 ## 1.0.1 · December 2026
 
 - Replaced the New Year's Eve excursion illustration with a licensed photograph of real bioluminescence (Trevor McKinnon / Unsplash, Jervis Bay, Australia), with an explicit photo caption and credit.
