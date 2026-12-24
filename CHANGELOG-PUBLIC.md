@@ -2,6 +2,10 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.3 · December 2026
+
+- Refined the December 31 excursion page with a clear availability action, concise booking copy and a factual photograph credit.
+
 ## 1.0.2 · December 2026
 
 - Added English and Thai translations for Tarzan Adventure; all three language catalogues now include 60 excursions.
