@@ -2,6 +2,10 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.7 · December 2026
+
+- Framed the New Year's Eve social preview in Double Bottle's cream, dark-green and gold style, retaining the genuine photograph and all three language variants.
+
 ## 1.0.6 · December 2026
 
 - Added a dedicated wide photo preview for the New Year's Eve excursion when shared in messengers and social networks, in all three languages.
