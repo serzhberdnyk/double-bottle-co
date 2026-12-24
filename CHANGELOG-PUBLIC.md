@@ -2,6 +2,10 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.9 · December 2026
+
+- Simplified the departure panel, removed the redundant slogan and aligned geolocation and messaging controls on one responsive row.
+
 ## 1.0.8 · December 2026
 
 - Added direct Telegram and WhatsApp icon buttons on the homepage and in the public header, keeping the original service marks and Double Bottle's cream border style.
