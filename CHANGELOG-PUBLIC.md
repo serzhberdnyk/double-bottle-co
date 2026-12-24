@@ -2,6 +2,10 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.4 · December 2026
+
+- Refined the New Year excursion overview in Russian, English and Thai.
+
 ## 1.0.3 · December 2026
 
 - Refined the December 31 excursion page with a clear availability action, concise booking copy and a factual photograph credit.
