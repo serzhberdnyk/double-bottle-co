@@ -2,6 +2,11 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.1 · December 2026
+
+- Replaced the New Year's Eve excursion illustration with a licensed photograph of real bioluminescence (Trevor McKinnon / Unsplash, Jervis Bay, Australia), with an explicit photo caption and credit.
+- The homepage layout remains unchanged.
+
 ## 1.0.0 · December 2026
 
 First full public release of the Double Bottle island atlas and excursion catalogue.
