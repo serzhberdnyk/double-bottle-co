@@ -2,6 +2,11 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.8 · December 2026
+
+- Added direct Telegram and WhatsApp icon buttons on the homepage and in the public header, keeping the original service marks and Double Bottle's cream border style.
+- Removed the visible photo credit line from the New Year's Eve excursion; source credit remains on the credits page.
+
 ## 1.0.7 · December 2026
 
 - Framed the New Year's Eve social preview in Double Bottle's cream, dark-green and gold style, retaining the genuine photograph and all three language variants.
