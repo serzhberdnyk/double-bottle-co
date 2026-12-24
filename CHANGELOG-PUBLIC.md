@@ -2,6 +2,14 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.6 · December 2026
+
+- Added a dedicated wide photo preview for the New Year's Eve excursion when shared in messengers and social networks, in all three languages.
+
+## 1.0.5 · December 2026
+
+- Updated logo links to return to the unfiltered homepage in the current language.
+
 ## 1.0.4 · December 2026
 
 - Refined the New Year excursion overview in Russian, English and Thai.
