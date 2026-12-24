@@ -1,0 +1,20 @@
+# Double Bottle — release notes
+
+[Official website](https://doublebottle.co/)
+
+## 1.0.0 · December 2026
+
+First full public release of the Double Bottle island atlas and excursion catalogue.
+
+### Website
+- Illustrated regional maps, interactive places and tour departure regions
+- Russian, English and Thai catalogue with program options, durations and prices
+- Search, filters, favorites and booking enquiries
+- Responsive tour pages, improved navigation and visual identity
+- New Year's Eve excursion on Ko Lanta
+
+### Administration
+- Catalogue, map, translation and publication tools
+- Unified website and administration version numbering
+
+This document records public-facing changes. Source code, private records and infrastructure configuration are maintained separately.
