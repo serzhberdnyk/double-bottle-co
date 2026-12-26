@@ -2,6 +2,10 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.12 · December 2026
+
+- Added the nighttime glowing-plankton swim to the Koh Lanta departure catalogue, with the new cover, per-person rate and programme details.
+
 ## 1.0.11 · December 2026
 
 - Added Eco Lanta Hideaway Beach Resort to the Koh Lanta map, with its official website link, in Russian, English and Thai.
