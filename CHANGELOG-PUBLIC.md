@@ -2,6 +2,10 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.13 · December 2026
+
+- Moved the 700 THB plankton swim into the first row of the Koh Lanta catalogue and replaced the illustration with an authentic bioluminescence photograph. Other regional lists and tour details remain unchanged.
+
 ## 1.0.12 · December 2026
 
 - Added the nighttime glowing-plankton swim to the Koh Lanta departure catalogue, with the new cover, per-person rate and programme details.
