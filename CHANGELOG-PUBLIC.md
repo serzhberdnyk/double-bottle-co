@@ -2,6 +2,10 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.15 · December 2026
+
+- Made the owner’s inquiry control more visible on narrow screens, with a dedicated top-level button and a clearer access explanation for catalogue editors. Existing requests and email notifications are unchanged.
+
 ## 1.0.14 · December 2026
 
 - Improved inquiry notifications and the new-inquiry indicator in the administration panel. Existing tour inquiry forms and saved inquiries remain unchanged.
