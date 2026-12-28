@@ -2,6 +2,10 @@
 
 [Official website](https://doublebottle.co/)
 
+## 1.0.14 · December 2026
+
+- Improved inquiry notifications and the new-inquiry indicator in the administration panel. Existing tour inquiry forms and saved inquiries remain unchanged.
+
 ## 1.0.13 · December 2026
 
 - Moved the 700 THB plankton swim into the first row of the Koh Lanta catalogue and replaced the illustration with an authentic bioluminescence photograph. Other regional lists and tour details remain unchanged.
